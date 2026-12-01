@@ -61,8 +61,16 @@
     "organization": "Ananda College",
     "description": "Winner of the prestigious Fritz Kunz Award for academic excellence at Ananda College.",
     "media": [
-      { "type": "image", "url": "/images/fritz-kunz.svg", "caption": "Receiving the Fritz Kunz Award" },
-      { "type": "video", "url": "https://www.youtube.com/watch?v=4QBQeXTYpYI&t=45s", "caption": "Fritz Kunz Challenge Trophy — Full Video" }
+      {
+        "type": "video",
+        "url": "https://www.youtube.com/watch?v=4QBQeXTYpYI&t=45s",
+        "caption": "Fritz Kunz Challenge Trophy — Full Video"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-2022.jpg",
+        "caption": "Annual Prize Giving 2022"
+      }
     ]
   },
   {
@@ -81,7 +89,18 @@
     "year": "2022",
     "organization": "Department of Examinations",
     "description": "English Medium (Index 2044668, Jan. 2023). Physics (A), Chemistry (A), Combined Mathematics (A), General English (A). Common General Test: 088. Z-Score: +2.5049.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-al.jpg",
+        "caption": "Annual Prize Giving — A/L results"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-al-2.jpg",
+        "caption": "Annual Prize Giving — A/L results"
+      }
+    ]
   },
   {
     "id": "4",
@@ -99,7 +118,13 @@
     "year": "2021",
     "organization": "Daham Pasal",
     "description": "Sinhala Medium (Index 8163006). Buddha Charithaya (C), Buddha Dharmaya & Pali (C), Sasana Ithihasaya (D), Bauddha Sanskruthiya (C). Results issued 2021 for 2019 examination.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/dhamma-school-final.jpg",
+        "caption": "Dhamma School final certificate"
+      }
+    ]
   },
   {
     "id": "6",
@@ -117,7 +142,13 @@
     "year": "2021",
     "organization": "Daham Pasal",
     "description": "Completed Daham Pasal Awasana (2021).",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/dhamma-school-final.jpg",
+        "caption": "Dhamma School final certificate"
+      }
+    ]
   },
   {
     "id": "8",
@@ -126,7 +157,13 @@
     "year": "2019",
     "organization": "Ananda College",
     "description": "Recognised for achieving excellence at the GCE O/L Examination 2019.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-ol.jpg",
+        "caption": "Annual Prize Giving — O/L excellence"
+      }
+    ]
   },
   {
     "id": "9",
@@ -135,7 +172,13 @@
     "year": "2019",
     "organization": "Ananda College",
     "description": "Merit award for achieving excellence in all subjects — 3rd Term 2019.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-2019-cert.jpg",
+        "caption": "Prize Giving 2019 certificate"
+      }
+    ]
   },
   {
     "id": "10",
@@ -144,7 +187,13 @@
     "year": "2019",
     "organization": "Ananda College",
     "description": "Merit award for achieving excellence in all subjects — 1st Term 2019.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-2019-cert-2.jpg",
+        "caption": "Prize Giving 2019 certificate"
+      }
+    ]
   },
   {
     "id": "11",
@@ -153,7 +202,13 @@
     "year": "2019",
     "organization": "Colombo Educational Zone",
     "description": "Zonal Level Award — Merit at the Colombo Educational Zone Mathematics Quiz Competition 2019.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/math-quiz-zonal.jpg",
+        "caption": "Colombo Zonal Mathematics Quiz — merit certificate"
+      }
+    ]
   },
   {
     "id": "12",
@@ -180,7 +235,13 @@
     "year": "2018",
     "organization": "Ananda College",
     "description": "Mathematics (English Medium) Subject Prize Winner at Annual Prize Giving 2018.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/prize-giving-2018-cert.jpg",
+        "caption": "Mathematics subject prize — Prize Giving 2018"
+      }
+    ]
   },
   {
     "id": "15",
@@ -207,7 +268,13 @@
     "year": "2017",
     "organization": "Ananda College",
     "description": "Member of the winning team at Mind Probe 2017 (Annual Inter-Class Quiz Competition).",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/mind-probe-2017.jpg",
+        "caption": "Mind Probe 2017 — winning team certificate"
+      }
+    ]
   },
   {
     "id": "18",
@@ -261,7 +328,13 @@
     "year": "2013",
     "organization": "Department of Examinations",
     "description": "Scored 182 marks at the Grade 5 Scholarship Examination 2013.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/grade5-scholarship.jpg",
+        "caption": "Grade 5 Scholarship Examination certificate"
+      }
+    ]
   },
   {
     "id": "24",
@@ -307,7 +380,26 @@
     "organization": "Ananda College",
     "description": "Swimming Captain of Ananda College — 2021.",
     "media": [
-      { "type": "image", "url": "/images/swimming-captain.svg", "caption": "As Swimming Captain, Ananda College" }
+      {
+        "type": "image",
+        "url": "/images/gallery/swimming-captain-2021.jpg",
+        "caption": "Swimming Captain — Ananda College, 2021"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/swimming-captain-2021-portrait.jpg",
+        "caption": "Swimming Captain 2021 — portrait"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/swimming-captain-2021-2.jpg",
+        "caption": "Swimming Captain 2021 with the team"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/past-captains-2022.jpg",
+        "caption": "Past swimming captains — Ananda College, 2022"
+      }
     ]
   },
   {
@@ -317,7 +409,28 @@
     "year": "2019",
     "organization": "Ananda College",
     "description": "Swimming House Captain of Vijaya House — 2019.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/interhouse-champions.jpg",
+        "caption": "Champion house — Inter House Swimming Meet"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/interhouse-champions-2.jpg",
+        "caption": "Champion house celebration"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/interhouse-champions-3.jpg",
+        "caption": "Champion house celebration"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/interhouse-award-giving.jpg",
+        "caption": "Receiving the championship award"
+      }
+    ]
   },
   {
     "id": "30",
@@ -344,9 +457,7 @@
     "year": "2013",
     "organization": "Thurstan College, Colombo",
     "description": "Head Prefect of the Primary Prefect Guild — Thurstan College, Colombo, 2013.",
-    "media": [
-      { "type": "image", "url": "/images/head-prefect.svg", "caption": "Head Prefect — Thurstan College" }
-    ]
+    "media": []
   },
   {
     "id": "33",
@@ -365,7 +476,11 @@
     "organization": "Ananda College",
     "description": "Anada Padma Award for Swimming 2020–2021.",
     "media": [
-      { "type": "image", "url": "/images/anada-padma.svg", "caption": "Receiving the Anada Padma Award" }
+      {
+        "type": "image",
+        "url": "/images/gallery/anada-padma-colors-nite-2020.jpg",
+        "caption": "Winner of the Anada Padma — Ananda College Colors Nite 2020"
+      }
     ]
   },
   {
@@ -375,7 +490,23 @@
     "year": "2021",
     "organization": "Ananda College",
     "description": "School Colours for Swimming 2020–2021.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/colours-poolside-1.jpg",
+        "caption": "Colours award — poolside, Ananda College"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/colours-poolside-2.jpg",
+        "caption": "Colours award — Ananda College"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/colours-ceremony-2020-21.jpg",
+        "caption": "Colours Award Ceremony 2020/2021 — Ananda College"
+      }
+    ]
   },
   {
     "id": "36",
@@ -384,7 +515,18 @@
     "year": "2019",
     "organization": "Western Province",
     "description": "Western Province School Games Colours Award 2019 — Merit.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/western-province-colours-team.jpg",
+        "caption": "Western Province School Games Colours — team"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/western-province-colours-2.jpg",
+        "caption": "Western Province School Games Colours award"
+      }
+    ]
   },
   {
     "id": "37",
@@ -402,7 +544,38 @@
     "year": "2019",
     "organization": "Milo/Pram Malaysia",
     "description": "Participant of the 54th Milo/Pram Malaysia Invitational Age Group Swimming Championship.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/malaysia-invitational.jpg",
+        "caption": "54th Milo/Pram Malaysia Invitational Age Group Championship"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/malaysia-team.jpg",
+        "caption": "Sri Lankan team — Malaysia Invitational"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/malaysia-ananda-team.jpg",
+        "caption": "Ananda College team — Malaysia Invitational"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/malaysia-pool.jpg",
+        "caption": "Competition pool — Malaysia"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/malaysia-pool-2.jpg",
+        "caption": "Racing in Malaysia"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/malaysia-scoreboard.jpg",
+        "caption": "Results board — Malaysia Invitational"
+      }
+    ]
   },
   {
     "id": "39",
@@ -411,7 +584,18 @@
     "year": "2018",
     "organization": "Western Province",
     "description": "Western Province School Games Colours Award 2018 — Merit.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/western-province-colours-team.jpg",
+        "caption": "Western Province School Games Colours — team"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/western-province-colours-2.jpg",
+        "caption": "Western Province School Games Colours award"
+      }
+    ]
   },
   {
     "id": "40",
@@ -429,7 +613,13 @@
     "year": "2017",
     "organization": "Western Province",
     "description": "Western Province School Games Colours Award — 2017.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/western-province-colours-2017.jpg",
+        "caption": "Western Province School Colours Awards 2017"
+      }
+    ]
   },
   {
     "id": "42",
@@ -456,7 +646,13 @@
     "year": "2019",
     "organization": "All Island Drama Competition",
     "description": "3rd Place at the All Island Drama Competition 2019.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/all-island-drama.jpg",
+        "caption": "All Island Drama Competition — 3rd place certificate"
+      }
+    ]
   },
   {
     "id": "45",
@@ -519,7 +715,28 @@
     "year": "2023",
     "organization": "Two Miles Sea Swim",
     "description": "81st Place at the 84th Annual Two Miles Sea Swim — 2023.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/two-mile-sea-swim-1.jpg",
+        "caption": "84th Annual Two Miles Sea Swim"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/two-mile-sea-swim-2.jpg",
+        "caption": "Two Miles Sea Swim — start"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/two-mile-sea-swim-3.jpg",
+        "caption": "Two Miles Sea Swim — finish"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/two-mile-sea-swim-4.jpg",
+        "caption": "Two Miles Sea Swim"
+      }
+    ]
   },
   {
     "id": "52",
@@ -528,9 +745,7 @@
     "year": "2020",
     "organization": "National Sports Festival",
     "description": "1st Place — XLVI National Sports Festival (Inter Divisional Secretariat Sports Competition) — 400m Freestyle.",
-    "media": [
-      { "type": "image", "url": "/images/national-sports-gold.svg", "caption": "Gold medal podium — 400m Freestyle" }
-    ]
+    "media": []
   },
   {
     "id": "53",
@@ -620,7 +835,18 @@
     "year": "2019",
     "organization": "Sri Lanka Schools' Aquatic Sports Championship",
     "description": "1st Place — Sri Lanka Schools' Aquatic Sports Championship (Under 18) — 4×100m Free Relay.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2019.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2019"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2019-2.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2019"
+      }
+    ]
   },
   {
     "id": "63",
@@ -629,7 +855,18 @@
     "year": "2019",
     "organization": "Sri Lanka Schools' Aquatic Sports Championship",
     "description": "2nd Place — Sri Lanka Schools' Aquatic Sports Championship (Under 18) — 200m Butterfly.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2019.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2019"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2019-2.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2019"
+      }
+    ]
   },
   {
     "id": "64",
@@ -746,7 +983,18 @@
     "year": "2018",
     "organization": "Sri Lanka Schools' Aquatic Sports Championship",
     "description": "2nd Place — Sri Lanka Schools' Aquatic Sports Championship (under 15) — 200m Freestyle.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2018.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2018"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2018-2.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2018"
+      }
+    ]
   },
   {
     "id": "77",
@@ -755,7 +1003,18 @@
     "year": "2018",
     "organization": "Sri Lanka Schools' Aquatic Sports Championship",
     "description": "2nd Place — Sri Lanka Schools' Aquatic Sports Championship (under 15) — 400m Freestyle.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2018.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2018"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/sl-schools-2018-2.jpg",
+        "caption": "Sri Lanka Schools' Aquatic Championship 2018"
+      }
+    ]
   },
   {
     "id": "78",
@@ -962,7 +1221,13 @@
     "year": "2017",
     "organization": "Sub Junior National Short Course",
     "description": "1st Place — Sub Junior National Short Course — 200m Backstroke.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/200-back-1st-2017.jpg",
+        "caption": "1st place — 200m Backstroke, 2017"
+      }
+    ]
   },
   {
     "id": "101",
@@ -1043,7 +1308,13 @@
     "year": "2017",
     "organization": "Sub Junior National Aquatic Championship",
     "description": "2nd Place — Sub Junior National Aquatic Championship — 400m Freestyle.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/400-free-2nd-2017.jpg",
+        "caption": "2nd place — 400m Freestyle, 2017"
+      }
+    ]
   },
   {
     "id": "110",
@@ -1097,7 +1368,18 @@
     "year": "2017",
     "organization": "Pentathlon Swimming Championship",
     "description": "3rd Place — Pentathlon Swimming Championship.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/pentathlon-3rd.jpg",
+        "caption": "3rd place — Pentathlon Swimming Championship"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/pentathlon-3rd-2.jpg",
+        "caption": "Pentathlon Swimming Championship podium"
+      }
+    ]
   },
   {
     "id": "116",
@@ -1106,7 +1388,18 @@
     "year": "2017",
     "organization": "Inter House Swim Championship",
     "description": "Under-15 Champion Swimmer of the Inter House Swim Championship.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/interhouse-2017-u15.jpg",
+        "caption": "Under-15 Champion Swimmer — Ananda College Inter House 2017"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/interhouse-2017-winners.jpg",
+        "caption": "Award winners — Inter House Swimming Championship 2017"
+      }
+    ]
   },
   {
     "id": "117",
@@ -1515,12 +1808,23 @@
   },
   {
     "id": "162",
-    "title": "Swimming Colours — University of Moratuwa",
+    "title": "University Colours for Swimming — University of Moratuwa (2024 & 2025)",
     "category": "Swimming",
     "year": "2025",
     "organization": "University of Moratuwa",
-    "description": "Swimming Colours Award, University of Moratuwa (2024/25).",
-    "media": []
+    "description": "Awarded the University Colours Insignia for loyalty and performance in Swimming in both 2024 and 2025.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/uom-colours-2024.jpg",
+        "caption": "University Colours Insignia for Swimming — University of Moratuwa, 2024"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/uom-colours-2025.jpg",
+        "caption": "University Colours Insignia for Swimming — University of Moratuwa, 2025"
+      }
+    ]
   },
   {
     "id": "163",

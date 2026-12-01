@@ -14,6 +14,11 @@ type Props = {
 export default function EventGallery({ items }: Props) {
   const [failed, setFailed] = useState<Record<string, boolean>>({});
   const [active, setActive] = useState<GalleryItem | null>(null);
+  const [cat, setCat] = useState("All");
+  const [limit, setLimit] = useState(12);
+  const cats = ["All", ...Array.from(new Set(items.map((i) => i.category)))];
+  const filtered = cat === "All" ? items : items.filter((i) => i.category === cat);
+  const shown = filtered.slice(0, limit);
 
   const modalMedia: MediaItem[] = active
     ? [{ type: active.type, url: active.url, caption: active.caption }]
@@ -92,15 +97,35 @@ export default function EventGallery({ items }: Props) {
           </div>
         </motion.button>
       ) : (
+        <>
+        <div className="mb-6 flex flex-wrap gap-2" role="tablist" aria-label="Gallery categories">
+          {cats.map((c) => (
+            <button
+              key={c}
+              type="button"
+              role="tab"
+              aria-selected={cat === c}
+              onClick={() => {
+                setCat(c);
+                setLimit(12);
+              }}
+              className={`px-3.5 py-1.5 text-xs uppercase tracking-wider border transition-colors ${
+                cat === c ? "border-accent text-accent" : "border-border text-text-muted hover:border-border-hover"
+              }`}
+            >
+              {c} <span className="text-text-dim">({c === "All" ? items.length : items.filter((i) => i.category === c).length})</span>
+            </button>
+          ))}
+        </div>
         <div className="masonry">
-          {items.map((item, i) => (
+          {shown.map((item, i) => (
             <motion.button
               key={item.id}
               type="button"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.06, duration: 0.4 }}
+              transition={{ delay: Math.min((i % 12) * 0.04, 0.3), duration: 0.4 }}
               whileHover={{ scale: 1.015 }}
               onClick={() => setActive(item)}
               className="group relative w-full overflow-hidden border border-border bg-bg-surface text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -124,6 +149,8 @@ export default function EventGallery({ items }: Props) {
                         : item.url
                     }
                     alt={item.caption}
+                    loading="lazy"
+                    decoding="async"
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     onError={() =>
                       setFailed((f) => ({ ...f, [item.id]: true }))
@@ -153,6 +180,18 @@ export default function EventGallery({ items }: Props) {
             </motion.button>
           ))}
         </div>
+        {filtered.length > limit && (
+          <div className="mt-6 text-center">
+            <button
+              type="button"
+              onClick={() => setLimit((l) => l + 12)}
+              className="border border-border px-5 py-2.5 text-sm text-text-muted hover:border-accent hover:text-accent transition-colors"
+            >
+              Show more ({filtered.length - limit} remaining)
+            </button>
+          </div>
+        )}
+        </>
       )}
 
       <MediaModal

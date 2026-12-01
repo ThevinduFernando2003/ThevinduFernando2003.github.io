@@ -38,3 +38,8 @@ next-env.d.ts
 
 # raw video source files (too large for git; host on YouTube and link instead)
 data/*.mp4
+
+# raw photo originals (compressed copies live in public/images/gallery)
+data/*.jpg
+data/*.jpeg
+data/*.png

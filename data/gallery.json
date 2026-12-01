@@ -3,7 +3,539 @@
     "id": "g1v",
     "type": "video",
     "url": "https://www.youtube.com/watch?v=4QBQeXTYpYI&t=45s",
-    "caption": "Fritz Kunz Challenge Trophy — Full Video",
+    "caption": "Fritz Kunz Challenge Trophy 2023 — Annual Prize Giving (video)",
     "category": "Academics"
+  },
+  {
+    "id": "uom-colours-2024",
+    "type": "image",
+    "url": "/images/gallery/uom-colours-2024.jpg",
+    "caption": "University Colours Insignia for Swimming — University of Moratuwa, 2024",
+    "category": "University"
+  },
+  {
+    "id": "uom-colours-2025",
+    "type": "image",
+    "url": "/images/gallery/uom-colours-2025.jpg",
+    "caption": "University Colours Insignia for Swimming — University of Moratuwa, 2025",
+    "category": "University"
+  },
+  {
+    "id": "uom-interhouse-champions-1",
+    "type": "image",
+    "url": "/images/gallery/uom-interhouse-champions-1.jpg",
+    "caption": "Champions — University of Moratuwa Inter-House Swimming Meet",
+    "category": "University"
+  },
+  {
+    "id": "uom-interhouse-champions-2",
+    "type": "image",
+    "url": "/images/gallery/uom-interhouse-champions-2.jpg",
+    "caption": "With the trophy — University Inter-House Swimming Meet",
+    "category": "University"
+  },
+  {
+    "id": "uom-interhouse-champions-3",
+    "type": "image",
+    "url": "/images/gallery/uom-interhouse-champions-3.jpg",
+    "caption": "Champions' celebration — University Inter-House Swimming Meet",
+    "category": "University"
+  },
+  {
+    "id": "uom-avurudu-swim-team",
+    "type": "image",
+    "url": "/images/gallery/uom-avurudu-swim-team.jpg",
+    "caption": "University Sports Council Avurudu swim team",
+    "category": "University"
+  },
+  {
+    "id": "uom-team-lab",
+    "type": "image",
+    "url": "/images/gallery/uom-team-lab.jpg",
+    "caption": "With teammates in the CSE lab — University of Moratuwa",
+    "category": "University"
+  },
+  {
+    "id": "swimming-butterfly",
+    "type": "image",
+    "url": "/images/gallery/swimming-butterfly.jpg",
+    "caption": "Butterfly in competition",
+    "category": "Swimming"
+  },
+  {
+    "id": "swimming-captain-2021",
+    "type": "image",
+    "url": "/images/gallery/swimming-captain-2021.jpg",
+    "caption": "Swimming Captain — Ananda College, 2021",
+    "category": "Swimming"
+  },
+  {
+    "id": "swimming-captain-2021-portrait",
+    "type": "image",
+    "url": "/images/gallery/swimming-captain-2021-portrait.jpg",
+    "caption": "Swimming Captain 2021 — portrait",
+    "category": "Swimming"
+  },
+  {
+    "id": "swimming-captain-2021-2",
+    "type": "image",
+    "url": "/images/gallery/swimming-captain-2021-2.jpg",
+    "caption": "Swimming Captain 2021 with the team",
+    "category": "Swimming"
+  },
+  {
+    "id": "colours-poolside-1",
+    "type": "image",
+    "url": "/images/gallery/colours-poolside-1.jpg",
+    "caption": "Colours award — poolside, Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "colours-poolside-2",
+    "type": "image",
+    "url": "/images/gallery/colours-poolside-2.jpg",
+    "caption": "Colours award — Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "past-captains-2022",
+    "type": "image",
+    "url": "/images/gallery/past-captains-2022.jpg",
+    "caption": "Past swimming captains — Ananda College, 2022",
+    "category": "Swimming"
+  },
+  {
+    "id": "anada-padma-colors-nite-2020",
+    "type": "image",
+    "url": "/images/gallery/anada-padma-colors-nite-2020.jpg",
+    "caption": "Winner of the Anada Padma — Ananda College Colors Nite 2020",
+    "category": "Swimming"
+  },
+  {
+    "id": "colours-ceremony-2020-21",
+    "type": "image",
+    "url": "/images/gallery/colours-ceremony-2020-21.jpg",
+    "caption": "Colours Award Ceremony 2020/2021 — Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "colors-nite-2022",
+    "type": "image",
+    "url": "/images/gallery/colors-nite-2022.jpg",
+    "caption": "Colors Nite 2022 — Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "colors-nite-2022-parents",
+    "type": "image",
+    "url": "/images/gallery/colors-nite-2022-parents.jpg",
+    "caption": "Colors Nite 2022 with my parents",
+    "category": "Swimming"
+  },
+  {
+    "id": "colors-nite-2022-parents-2",
+    "type": "image",
+    "url": "/images/gallery/colors-nite-2022-parents-2.jpg",
+    "caption": "Colors Nite 2022 — family",
+    "category": "Swimming"
+  },
+  {
+    "id": "colors-nite-2022-mom",
+    "type": "image",
+    "url": "/images/gallery/colors-nite-2022-mom.jpg",
+    "caption": "Colors Nite 2022 with my mother",
+    "category": "Swimming"
+  },
+  {
+    "id": "western-province-colours-team",
+    "type": "image",
+    "url": "/images/gallery/western-province-colours-team.jpg",
+    "caption": "Western Province School Games Colours — team",
+    "category": "Swimming"
+  },
+  {
+    "id": "western-province-colours-2",
+    "type": "image",
+    "url": "/images/gallery/western-province-colours-2.jpg",
+    "caption": "Western Province School Games Colours award",
+    "category": "Swimming"
+  },
+  {
+    "id": "western-province-colours-2017",
+    "type": "image",
+    "url": "/images/gallery/western-province-colours-2017.jpg",
+    "caption": "Western Province School Colours Awards 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "malaysia-invitational",
+    "type": "image",
+    "url": "/images/gallery/malaysia-invitational.jpg",
+    "caption": "54th Milo/Pram Malaysia Invitational Age Group Championship",
+    "category": "Swimming"
+  },
+  {
+    "id": "malaysia-team",
+    "type": "image",
+    "url": "/images/gallery/malaysia-team.jpg",
+    "caption": "Sri Lankan team — Malaysia Invitational",
+    "category": "Swimming"
+  },
+  {
+    "id": "malaysia-ananda-team",
+    "type": "image",
+    "url": "/images/gallery/malaysia-ananda-team.jpg",
+    "caption": "Ananda College team — Malaysia Invitational",
+    "category": "Swimming"
+  },
+  {
+    "id": "malaysia-pool",
+    "type": "image",
+    "url": "/images/gallery/malaysia-pool.jpg",
+    "caption": "Competition pool — Malaysia",
+    "category": "Swimming"
+  },
+  {
+    "id": "malaysia-pool-2",
+    "type": "image",
+    "url": "/images/gallery/malaysia-pool-2.jpg",
+    "caption": "Racing in Malaysia",
+    "category": "Swimming"
+  },
+  {
+    "id": "malaysia-scoreboard",
+    "type": "image",
+    "url": "/images/gallery/malaysia-scoreboard.jpg",
+    "caption": "Results board — Malaysia Invitational",
+    "category": "Swimming"
+  },
+  {
+    "id": "two-mile-sea-swim-1",
+    "type": "image",
+    "url": "/images/gallery/two-mile-sea-swim-1.jpg",
+    "caption": "84th Annual Two Miles Sea Swim",
+    "category": "Swimming"
+  },
+  {
+    "id": "two-mile-sea-swim-2",
+    "type": "image",
+    "url": "/images/gallery/two-mile-sea-swim-2.jpg",
+    "caption": "Two Miles Sea Swim — start",
+    "category": "Swimming"
+  },
+  {
+    "id": "two-mile-sea-swim-3",
+    "type": "image",
+    "url": "/images/gallery/two-mile-sea-swim-3.jpg",
+    "caption": "Two Miles Sea Swim — finish",
+    "category": "Swimming"
+  },
+  {
+    "id": "two-mile-sea-swim-4",
+    "type": "image",
+    "url": "/images/gallery/two-mile-sea-swim-4.jpg",
+    "caption": "Two Miles Sea Swim",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-2018",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-2018.jpg",
+    "caption": "Sri Lanka Schools' Aquatic Championship 2018",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-2018-2",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-2018-2.jpg",
+    "caption": "Sri Lanka Schools' Aquatic Championship 2018",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-2019",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-2019.jpg",
+    "caption": "Sri Lanka Schools' Aquatic Championship 2019",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-2019-2",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-2019-2.jpg",
+    "caption": "Sri Lanka Schools' Aquatic Championship 2019",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-ananda-team",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-ananda-team.jpg",
+    "caption": "Ananda College swim team — Sri Lanka Schools",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-ananda-team-1",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-ananda-team-1.jpg",
+    "caption": "Ananda College swim team",
+    "category": "Swimming"
+  },
+  {
+    "id": "sl-schools-ananda-team-2",
+    "type": "image",
+    "url": "/images/gallery/sl-schools-ananda-team-2.jpg",
+    "caption": "Ananda College swim team",
+    "category": "Swimming"
+  },
+  {
+    "id": "200-back-1st-2017",
+    "type": "image",
+    "url": "/images/gallery/200-back-1st-2017.jpg",
+    "caption": "1st place — 200m Backstroke, 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "400-free-2nd-2017",
+    "type": "image",
+    "url": "/images/gallery/400-free-2nd-2017.jpg",
+    "caption": "2nd place — 400m Freestyle, 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "100-free-2nd-2017",
+    "type": "image",
+    "url": "/images/gallery/100-free-2nd-2017.jpg",
+    "caption": "2nd place — 100m Freestyle, 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "100-free-2nd-2017-2",
+    "type": "image",
+    "url": "/images/gallery/100-free-2nd-2017-2.jpg",
+    "caption": "100m Freestyle podium, 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "200-free-3rd-2018",
+    "type": "image",
+    "url": "/images/gallery/200-free-3rd-2018.jpg",
+    "caption": "3rd place — 200m Freestyle, 2018",
+    "category": "Swimming"
+  },
+  {
+    "id": "relay-carnival-2018",
+    "type": "image",
+    "url": "/images/gallery/relay-carnival-2018.jpg",
+    "caption": "2nd place — Relay Carnival 2018",
+    "category": "Swimming"
+  },
+  {
+    "id": "pentathlon-3rd",
+    "type": "image",
+    "url": "/images/gallery/pentathlon-3rd.jpg",
+    "caption": "3rd place — Pentathlon Swimming Championship",
+    "category": "Swimming"
+  },
+  {
+    "id": "pentathlon-3rd-2",
+    "type": "image",
+    "url": "/images/gallery/pentathlon-3rd-2.jpg",
+    "caption": "Pentathlon Swimming Championship podium",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-2017-u15",
+    "type": "image",
+    "url": "/images/gallery/interhouse-2017-u15.jpg",
+    "caption": "Under-15 Champion Swimmer — Ananda College Inter House 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-2017-winners",
+    "type": "image",
+    "url": "/images/gallery/interhouse-2017-winners.jpg",
+    "caption": "Award winners — Inter House Swimming Championship 2017",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-2018",
+    "type": "image",
+    "url": "/images/gallery/interhouse-2018.jpg",
+    "caption": "Inter House Swimming Meet 2018 — Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-1",
+    "type": "image",
+    "url": "/images/gallery/interhouse-1.jpg",
+    "caption": "Inter House Swimming Meet — Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-2",
+    "type": "image",
+    "url": "/images/gallery/interhouse-2.jpg",
+    "caption": "Inter House Swimming Meet — Ananda College",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-champions",
+    "type": "image",
+    "url": "/images/gallery/interhouse-champions.jpg",
+    "caption": "Champion house — Inter House Swimming Meet",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-champions-2",
+    "type": "image",
+    "url": "/images/gallery/interhouse-champions-2.jpg",
+    "caption": "Champion house celebration",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-champions-3",
+    "type": "image",
+    "url": "/images/gallery/interhouse-champions-3.jpg",
+    "caption": "Champion house celebration",
+    "category": "Swimming"
+  },
+  {
+    "id": "interhouse-award-giving",
+    "type": "image",
+    "url": "/images/gallery/interhouse-award-giving.jpg",
+    "caption": "Receiving the championship award",
+    "category": "Swimming"
+  },
+  {
+    "id": "medal-winners",
+    "type": "image",
+    "url": "/images/gallery/medal-winners.jpg",
+    "caption": "Medal winners at the pool",
+    "category": "Swimming"
+  },
+  {
+    "id": "age-group-meet",
+    "type": "image",
+    "url": "/images/gallery/age-group-meet.jpg",
+    "caption": "Early days — age-group swim meet",
+    "category": "Swimming"
+  },
+  {
+    "id": "ananda-swim-team-2016",
+    "type": "image",
+    "url": "/images/gallery/ananda-swim-team-2016.jpg",
+    "caption": "Ananda College swim team, 2016",
+    "category": "Swimming"
+  },
+  {
+    "id": "prize-giving-al",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-al.jpg",
+    "caption": "Annual Prize Giving — A/L results",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-al-2",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-al-2.jpg",
+    "caption": "Annual Prize Giving — A/L results",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-ol",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-ol.jpg",
+    "caption": "Annual Prize Giving — O/L excellence",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-2022",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-2022.jpg",
+    "caption": "Annual Prize Giving 2022",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-2021",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-2021.jpg",
+    "caption": "Annual Prize Giving 2021",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-2019-cert",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-2019-cert.jpg",
+    "caption": "Prize Giving 2019 certificate",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-2019-cert-2",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-2019-cert-2.jpg",
+    "caption": "Prize Giving 2019 certificate",
+    "category": "Academics"
+  },
+  {
+    "id": "prize-giving-2018-cert",
+    "type": "image",
+    "url": "/images/gallery/prize-giving-2018-cert.jpg",
+    "caption": "Mathematics subject prize — Prize Giving 2018",
+    "category": "Academics"
+  },
+  {
+    "id": "math-quiz-zonal",
+    "type": "image",
+    "url": "/images/gallery/math-quiz-zonal.jpg",
+    "caption": "Colombo Zonal Mathematics Quiz — merit certificate",
+    "category": "Academics"
+  },
+  {
+    "id": "mind-probe-2017",
+    "type": "image",
+    "url": "/images/gallery/mind-probe-2017.jpg",
+    "caption": "Mind Probe 2017 — winning team certificate",
+    "category": "Academics"
+  },
+  {
+    "id": "grade5-scholarship",
+    "type": "image",
+    "url": "/images/gallery/grade5-scholarship.jpg",
+    "caption": "Grade 5 Scholarship Examination certificate",
+    "category": "Academics"
+  },
+  {
+    "id": "dhamma-school-final",
+    "type": "image",
+    "url": "/images/gallery/dhamma-school-final.jpg",
+    "caption": "Dhamma School final certificate",
+    "category": "Academics"
+  },
+  {
+    "id": "all-island-drama",
+    "type": "image",
+    "url": "/images/gallery/all-island-drama.jpg",
+    "caption": "All Island Drama Competition — 3rd place certificate",
+    "category": "Extra-Curricular"
+  },
+  {
+    "id": "class-grade13",
+    "type": "image",
+    "url": "/images/gallery/class-grade13.jpg",
+    "caption": "Grade 13 class — Ananda College",
+    "category": "School Life"
+  },
+  {
+    "id": "class-selfie-2",
+    "type": "image",
+    "url": "/images/gallery/class-selfie-2.jpg",
+    "caption": "Classmates — Ananda College",
+    "category": "School Life"
+  },
+  {
+    "id": "class-last-day",
+    "type": "image",
+    "url": "/images/gallery/class-last-day.jpg",
+    "caption": "Last day of school",
+    "category": "School Life"
   }
 ]

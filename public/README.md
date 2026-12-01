@@ -1,24 +1,16 @@
-# Public Assets
+# Public assets
 
-Place your media files here using the paths referenced in `data/achievements.json` and `data/gallery.json`.
+| Path | What |
+|---|---|
+| `images/profile/` | Portrait used in the hero, structured data and social previews |
+| `images/projects/` | Project screenshots (1280×800 JPG), referenced from `data/projects.ts` |
+| `images/gallery/` | Achievement photos, referenced from `data/gallery.json` and `data/achievements.json` |
+| `cv/Thevindu_Fernando_CV.pdf` | CV linked from the navbar, hero and contact section |
+| `papers/` | MERCon 2026 paper |
+| `og-image.jpg` | 1200×630 social share card |
 
-## Expected structure
+## Adding achievement photos
 
-```
-public/
-  images/
-    fritz-kunz.jpg
-    head-prefect.jpg
-    swimming-captain.jpg
-    national-sports-gold.jpg
-    ml-bootcamp.jpg
-    anada-padma.jpg
-    science-society.jpg
-  videos/
-    400m-freestyle.mp4
-  cv/
-    Thevindu_Fernando_CV.pdf
-```
-
-SVG placeholders currently live in `public/images/*.svg` and are referenced from the JSON files.
-Replace them with your real photos/videos and update the `url` fields in `data/achievements.json` / `data/gallery.json` accordingly (e.g. change `.svg` → `.jpg` / `.mp4`).
+1. Compress the photo to about 1600px on the long side (JPG, quality ~78) and put it in `images/gallery/`.
+2. Add an entry to `data/gallery.json` (`id`, `type: "image"`, `url`, `caption`, `category`).
+3. To show it on a specific achievement, add `{ "type": "image", "url": "...", "caption": "..." }` to that achievement's `media` list in `data/achievements.json`.

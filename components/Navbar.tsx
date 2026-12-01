@@ -6,8 +6,10 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
   { href: "#about", label: "About" },
-  { href: "#journey", label: "Journey" },
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
+  { href: "#teams", label: "Teams" },
+  { href: "#open-source", label: "Open Source" },
   { href: "#achievements", label: "Achievements" },
   { href: "#contact", label: "Contact" },
 ];
@@ -38,7 +40,7 @@ export default function Navbar() {
           TF<span className="text-accent">.</span>
         </a>
 
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden lg:flex items-center gap-6">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -51,8 +53,17 @@ export default function Navbar() {
           ))}
         </ul>
 
+        <a
+          href="/cv/Thevindu_Fernando_CV.pdf"
+          target="_blank"
+          rel="noopener"
+          className="hidden lg:inline-flex border border-accent/60 px-3 py-1.5 text-xs uppercase tracking-wider text-accent hover:bg-accent/10 transition-colors"
+        >
+          CV
+        </a>
+
         <button
-          className="md:hidden text-text"
+          className="lg:hidden text-text"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -66,7 +77,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            className="md:hidden border-t border-border bg-bg/95 backdrop-blur-md"
+            className="lg:hidden border-t border-border bg-bg/95 backdrop-blur-md"
           >
             <ul className="flex flex-col px-6 py-4 gap-4">
               {links.map((l) => (

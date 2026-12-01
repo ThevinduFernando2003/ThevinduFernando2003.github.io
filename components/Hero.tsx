@@ -1,7 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, Mail } from "lucide-react";
+import { ArrowDown, FileDown, Mail } from "lucide-react";
+import SocialIcon from "./SocialIcon";
+import { PERSON, SOCIALS } from "@/lib/site";
 
 export default function Hero() {
   return (
@@ -31,23 +33,15 @@ export default function Hero() {
         />
       </div>
 
-      {/* Floating geometric accent */}
-      <div
-        className="float-el pointer-events-none absolute right-[12%] top-[28%] hidden lg:block"
-        aria-hidden
-      >
-        <div className="h-24 w-24 border border-accent/30 rotate-12" />
-        <div className="absolute -bottom-4 -left-4 h-16 w-16 border border-accent/15 -rotate-6" />
-      </div>
-
-      <div className="relative z-10 mx-auto max-w-6xl px-6 pt-24 pb-16 text-center md:text-left">
+      <div className="relative z-10 mx-auto max-w-6xl px-6 pt-28 pb-20 grid grid-cols-1 md:grid-cols-[1fr_auto] gap-12 items-center">
+        <div className="text-center md:text-left">
         <motion.p
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="mb-4 text-sm tracking-[0.25em] uppercase text-accent"
         >
-          CSE Undergraduate · University of Moratuwa
+          Software Engineer Intern · CSE, University of Moratuwa
         </motion.p>
 
         <motion.h1
@@ -67,32 +61,82 @@ export default function Hero() {
           transition={{ duration: 0.55, delay: 0.25 }}
           className="mt-6 max-w-xl text-lg md:text-xl text-text-muted leading-relaxed mx-auto md:mx-0"
         >
-          Building intelligent systems and scalable full-stack applications.
+          Building intelligent systems and scalable full-stack applications —
+          ML research, open-source contributor and national-level swimmer from
+          Colombo, Sri Lanka.
         </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.4 }}
-          className="mt-10 flex flex-col sm:flex-row items-center gap-4 justify-center md:justify-start"
+          className="mt-10 flex flex-col sm:flex-row flex-wrap items-center gap-4 justify-center md:justify-start"
         >
           <a
             href="#projects"
             className="group inline-flex items-center gap-2 bg-accent text-bg px-7 py-3.5 font-medium hover:scale-[1.03] transition-transform"
           >
             View Projects
-            <ArrowDown
-              size={16}
-              className="group-hover:translate-y-0.5 transition-transform"
-            />
+            <ArrowDown size={16} className="group-hover:translate-y-0.5 transition-transform" />
+          </a>
+          <a
+            href={PERSON.cv}
+            target="_blank"
+            rel="noopener"
+            className="inline-flex items-center gap-2 border border-accent/60 text-accent px-7 py-3.5 hover:bg-accent/10 transition-colors"
+          >
+            <FileDown size={16} />
+            View CV
           </a>
           <a
             href="#contact"
             className="inline-flex items-center gap-2 border border-border-hover text-text px-7 py-3.5 hover:border-accent hover:text-accent transition-colors"
           >
             <Mail size={16} />
-            Contact Me
+            Contact
           </a>
+        </motion.div>
+
+        <motion.ul
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.55 }}
+          className="mt-8 flex flex-wrap gap-3 justify-center md:justify-start"
+          aria-label="Profiles"
+        >
+          {SOCIALS.map((s) => (
+            <li key={s.key}>
+              <a
+                href={s.url}
+                target="_blank"
+                rel="noopener noreferrer me"
+                aria-label={`Thevindu Fernando on ${s.label}`}
+                title={s.label}
+                className="flex h-10 w-10 items-center justify-center border border-border text-text-muted hover:border-accent hover:text-accent transition-colors"
+              >
+                <SocialIcon name={s.key} />
+              </a>
+            </li>
+          ))}
+        </motion.ul>
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.96 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="relative mx-auto w-56 sm:w-64 md:w-72"
+        >
+          <div className="absolute -inset-3 border border-accent/30 rotate-3" aria-hidden />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={PERSON.photo}
+            alt="Thevindu Fernando — portrait"
+            width={700}
+            height={900}
+            fetchPriority="high"
+            className="relative w-full aspect-[7/9] object-cover border border-border"
+          />
         </motion.div>
       </div>
 

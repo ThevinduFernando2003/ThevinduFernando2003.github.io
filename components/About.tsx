@@ -57,10 +57,12 @@ export default function About() {
             <p className="text-text-muted text-lg leading-relaxed">
               I am a 3rd-year Computer Science and Engineering undergraduate
               at the University of Moratuwa (2024–2028), based in Colombo,
-              Sri Lanka, carrying a 3.36 CGPA across my first four semesters.
-              I specialize in full-stack architecture, systems
-              programming, compiler implementation, and applied machine
-              learning — with active practice across{" "}
+              Sri Lanka, carrying a 3.36 CGPA across my first four semesters,
+              and a Software Engineer intern at Axienta (Pvt) Ltd / Vendix AI.
+              I work across full-stack architecture, systems programming and
+              applied machine learning, co-authored a MERCon 2026 paper
+              nominated for Best Paper, and contribute to open source — with
+              active practice across{" "}
               <a
                 href="https://github.com/ThevinduFernando2003"
                 target="_blank"

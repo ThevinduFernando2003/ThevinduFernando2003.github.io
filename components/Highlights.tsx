@@ -28,7 +28,7 @@ const highlights = [
     icon: Trophy,
     title: "Athletic Pinnacle",
     points: [
-      "Swimming Colours — University of Moratuwa (2024/25)",
+      "University Colours for Swimming — UoM (2024 & 2025)",
       "Anada Padma Award for Swimming 2020–2021",
       "1st Place — 400m Freestyle, XLVI National Sports Festival",
       "School Colours & Western Province Colours",
