@@ -9,6 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "medium": "node scripts/fetch-medium.mjs",
+    "cv": "node scripts/build-cv.mjs",
     "resume": "node scripts/build-resume.mjs"
   },
   "dependencies": {

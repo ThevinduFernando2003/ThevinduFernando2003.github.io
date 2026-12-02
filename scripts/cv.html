@@ -1,0 +1,151 @@
+<!doctype html>
+<!-- Source of public/cv/Thevindu_Fernando_CV.pdf. Edit, then run `npm run cv`. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thevindu Fernando – CV</title>
+<style>
+  @page { size: A4; margin: 11mm 15mm; }
+  body { margin: 0; font: 9.6pt/1.27 Cambria, Georgia, serif; color: #000; }
+  h1 { margin: 0; text-align: center; font-size: 25pt; font-weight: 400; }
+  .contact { margin: 3pt 0 0; text-align: center; }
+  h2 { margin: 6.5pt 0 2.5pt; padding-bottom: 1pt; border-bottom: 0.6pt solid #000; font-size: 12.5pt; break-after: avoid; }
+  h3 { margin: 0; font-size: 9.6pt; font-weight: 400; display: flex; justify-content: space-between; gap: 12pt; break-after: avoid; }
+  h3 span { white-space: nowrap; }
+  p { margin: 0; }
+  ul { margin: 1pt 0 0; padding-left: 13pt; }
+  ul ul { list-style: "–  "; }
+  .item { break-inside: avoid; }
+  .item + .item { margin-top: 5pt; }
+  .stack { font-style: italic; }
+  a { color: #000; text-decoration: underline; text-decoration-thickness: 0.4pt; text-underline-offset: 1.5pt; }
+  .refs { display: grid; grid-template-columns: 1fr 1fr; break-inside: avoid; }
+</style>
+</head>
+<body>
+<h1>Thevindu Fernando</h1>
+<p class="contact">Sri Lanka | <a href="mailto:thevindufernando0315@gmail.com">thevindufernando0315@gmail.com</a> | +94 789962155 | <a href="https://www.linkedin.com/in/thevindu-fernando-4a63b3283/">LinkedIn</a> | <a href="https://github.com/ThevinduFernando2003">GitHub</a> | <a href="https://thevindufernando2003.github.io/">Portfolio</a></p>
+
+<h2>About Me</h2>
+<p>Computer Science &amp; Engineering undergraduate and Software Engineer Intern at Axienta / Vendix AI who enjoys translating real business needs into working technical systems – from a Sri Lankan legal-education platform to a national tourism marketplace. Comfortable across the full stack (Python/FastAPI, TypeScript/React) with hands-on experience in test automation, applied machine learning and quantitative research, alongside communication and problem-solving skills built through university leadership roles.</p>
+
+<h2>Work Experience</h2>
+<div class="item">
+  <h3><span><b>Axienta (Pvt) Ltd · Vendix AI (Pvt) Ltd</b>, Software Engineer Intern</span><span>Nov 2026 – Present</span></h3>
+  <ul>
+    <li>Quality engineering on Vendix SFA, a sales-force automation platform: test design and execution across tenant, AI chat assistant and ERP/SAP integration modules.</li>
+    <li>Validating Vantage → Vendix data migrations for live clients, with evidence workbooks and defect reports.</li>
+    <li>Built a Playwright + pytest automation framework for migration validation and a generator for QA test-case workbooks.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="item">
+  <h3><span><b>University of Moratuwa</b>, BSc Eng Hons, Computer Science &amp; Engineering</span><span>May 2024 – Present</span></h3>
+  <ul><li>3rd year undergraduate. CGPA (Semesters 1, 2, 3, 4): 3.36</li></ul>
+</div>
+<div class="item">
+  <h3><b>Ananda College, Colombo</b><span>Until 2022</span></h3>
+  <ul><li>GCE A/L 2022: 3A Passes (Physical Science Stream). Z-score: +2.5049</li></ul>
+</div>
+
+<h2>Publications</h2>
+<ul>
+  <li><b>"Impact of Cyclone Ditwah on the Colombo Stock Exchange: An Event Study on Market Reactions to Natural Disasters"</b> — Accepted, MERCon 2026 (Moratuwa Engineering Research Conference). <b>Joint First Author.</b>
+    <ul>
+      <li>Nominated for the <b>Best Paper Award</b> at MERCon 2026.</li>
+      <li>Event-study analysis of 71,044 daily records across 289 CSE-listed stocks; market-model CARs and significance testing (t-test, Wilcoxon) across 19 sectors.</li>
+      <li>Code &amp; data: <a href="https://github.com/dehanf/Disaster-Shock-Market-Response">Disaster-Shock-Market-Response</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Honors &amp; Awards</h2>
+<ul>
+  <li><b>Top 30 – Hemas AITHON 2026</b> | Issued by Hemas (Mar 2026)</li>
+  <li><b>Rank 71 – HackerRank Orchestrate, August 2026</b> (Message Notification Router challenge)</li>
+  <li><b>Participant – MoraXtreme 10.0</b></li>
+  <li><b>Swimming Colors Award – University of Moratuwa (2024/25)</b></li>
+</ul>
+
+<h2>Notable Projects</h2>
+<div class="item">
+  <h3><b>LearnMate AI – AI Study Platform for Sri Lankan Legal Education</b><span>Semester 5, Ongoing</span></h3>
+  <p class="stack">Python, FastAPI, React, MongoDB, Qdrant, Qwen 2.5 (LoRA/PEFT), LangChain</p>
+  <p>Sri Lankan law students needed a reliable way to actually study from dense legal PDFs, not just read them. Built an AI-powered platform delivering grounded Q&amp;A, summaries, and MCQs from legal source material. Fine-tuned Qwen 2.5 on legal text with a Gemini API fallback so the system degrades gracefully instead of hard-failing when the fine-tuned model underperforms. Owned the ML/fine-tuning track: dataset pipeline, LoRA setup, evaluation, and the offline MLOps lifecycle.</p>
+</div>
+<div class="item">
+  <h3><b>CeylonGuide AI – Multilingual AI Travel Companion for Sri Lanka Tourism</b><span><a href="https://github.com/ThevinduFernando2003/CeylonGuide-AI">CeylonGuide-AI</a></span></h3>
+  <p class="stack">TypeScript, Next.js, FastAPI, PostgreSQL, Redis</p>
+  <p>Built for the SLTDA Start-Up Competition 2026 to close a real gap in Sri Lankan tourism: fragmented trip planning and no trusted way to book verified local operators. A production-style platform combining conversational trip planning, crowd-aware itineraries, and a verified operator marketplace. Owned the full-stack MVP track – the itinerary/crowd engine, marketplace booking flow, and admin forecast dashboard.</p>
+</div>
+<div class="item">
+  <h3><b>MedBridge AI – AI-Powered Healthcare Navigator</b><span><a href="https://github.com/ThevinduFernando2003/MedBridge-Dream4">MedBridge-Dream4</a></span></h3>
+  <p class="stack">Python, Streamlit, CrewAI, Pydantic AI, OpenAI/Gemini, ChromaDB</p>
+  <p>Built at AgenTrix 2026, a 12-hour hackathon, as part of Team Dream4: a healthcare navigator with emergency response, appointment booking, medicine price comparison, and OCR-based prescription review. Implemented chat orchestration, emergency screening, RAG specialty grounding, and the Streamlit UI shell.</p>
+</div>
+<div class="item">
+  <h3><b>AgriSenseNet (Cropwise) – Smart Agriculture Platform</b><span><a href="https://github.com/AgriSenseNet/agri-dashboard">agri-dashboard</a></span></h3>
+  <p class="stack">React, FastAPI, Flutter, Kafka, Keycloak, Pytest</p>
+  <p>Semester 4 group project: a precision-agriculture IoT platform with a React dashboard, Flutter app, and FastAPI backend. Owned the Automation &amp; Testing role – built the smart irrigation logic with rain-aware scheduling, a 150+ line backend test suite, and calendar/water-analytics tooling.</p>
+</div>
+<div class="item">
+  <h3><b>ClinicPro – Multi-Branch Clinic Management System</b><span><a href="https://github.com/ThevinduFernando2003/Hospital-Management-System">Hospital-Mgmt-System</a></span></h3>
+  <p class="stack">MySQL, Node.js, Express, Bootstrap 5, Chart.js</p>
+  <p>Semester 3 DBMS team project: a full-stack clinic operations platform for multi-branch scheduling, patient registration, billing, and insurance, with role-based portals for Admin, Receptionist, Doctor, and Branch Manager. Contributed to frontend development.</p>
+</div>
+
+<h2>Open Source</h2>
+<ul>
+  <li><b>9 merged pull requests</b> across <a href="https://github.com/vacanza/holidays">vacanza/holidays</a> (holiday data), <a href="https://github.com/azukds/tubular">azukds/tubular</a> (a fix and benchmarks) and <a href="https://github.com/Nano-Collective/nanocoder">Nano-Collective/nanocoder</a> (a fix and refactoring).</li>
+</ul>
+
+<h2>Leadership &amp; Activities</h2>
+<div class="item">
+  <h3><b>IEEE CIS, Moratuwa Student Branch</b><span>Mar 2026 – Present</span></h3>
+  <ul>
+    <li><b>Vice Chairman (2026/27):</b> Serving on the executive committee, helping lead chapter strategy, events, and member engagement for the term.</li>
+    <li><b>Director, CIS Talks Episode 01:</b> Directed the first episode of the chapter's video series (<a href="https://www.youtube.com/watch?v=PYVfyaUeCYg">watch on YouTube</a>).</li>
+  </ul>
+</div>
+<div class="item">
+  <h3><b>Old Anandians' Engineers' Guild</b><span>Mar 2026 – Present</span></h3>
+  <ul><li><b>Director of School Affairs:</b> Coordinating engagement between the Guild and the school community.</li></ul>
+</div>
+<div class="item">
+  <h3><b>CSE Student Society, University of Moratuwa</b><span>2025/26</span></h3>
+  <ul><li><b>Committee Member – Professional Development &amp; Events Committee:</b> Supporting the planning and execution of professional development and society events.</li></ul>
+</div>
+<div class="item">
+  <h3><b>IESL RoboGames</b><span>May 2026</span></h3>
+  <ul><li><b>Compere &amp; Promoter (Media Committee):</b> Hosted the event and contributed to publicity and media promotion for the robotics competition.</li></ul>
+</div>
+<div class="item">
+  <h3><b>CSE Hit The Grounds</b><span>Jan 2026</span></h3>
+  <ul><li><b>Compere &amp; Promoter (Media Committee):</b> Hosted the event and contributed to publicity/media efforts for the annual cricket event.</li></ul>
+</div>
+
+<h2>Certificates</h2>
+<ul>
+  <li><b>Supervised Machine Learning: Regression and Classification</b>, DeepLearning.AI (Coursera)</li>
+  <li><b>Data Science Methodology</b>, IBM (Coursera)</li>
+  <li><b>Tools for Data Science</b>, IBM (Coursera)</li>
+  <li><b>Courses Completed – Kaggle:</b> Intro to Deep Learning, Feature Engineering, Data Cleaning, Pandas, Intro to Machine Learning</li>
+</ul>
+
+<h2>Technologies</h2>
+<p><b>Languages:</b> Python, C++, TypeScript, JavaScript, SQL</p>
+<p><b>Frontend:</b> React.js, Next.js, Tailwind CSS, Bootstrap 5</p>
+<p><b>Mobile:</b> Flutter</p>
+<p><b>Backend/Database:</b> Node.js, Express, FastAPI, MySQL, MongoDB, PostgreSQL, Redis, SQLite</p>
+<p><b>Testing:</b> Playwright, pytest</p>
+<p><b>Systems/Integration:</b> REST API design, OAuth/JWT authentication, Docker-ready deployments</p>
+<p><b>AI/ML:</b> Hugging Face Transformers, LoRA/PEFT, Qwen 2.5, LangChain, CrewAI, Pydantic AI, Qdrant, ChromaDB, scikit-learn, Pandas</p>
+
+<h2>References</h2>
+<div class="refs">
+  <p><b>Dr. Adeesha Wijayasiri</b><br>Senior Lecturer<br>Department of Computer Science &amp; Engineering<br>University of Moratuwa<br>adeeshaw@cse.mrt.ac.lk</p>
+  <p><b>Prof. Dulani Meedeniya</b><br>Senior Lecturer<br>Department of Computer Science &amp; Engineering<br>University of Moratuwa<br>dulanim@cse.mrt.ac.lk</p>
+</div>
+</body>
+</html>
