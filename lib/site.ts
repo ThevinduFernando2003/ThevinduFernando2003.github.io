@@ -5,7 +5,7 @@ export const PERSON = {
   fullName: "W. Thevindu Fernando",
   headline: "Software Engineer Intern · CSE Undergraduate, University of Moratuwa",
   description:
-    "Thevindu Fernando is a Computer Science & Engineering undergraduate at the University of Moratuwa, Sri Lanka, and a Software Engineer intern at Axienta (Vendix AI). He builds full-stack and machine-learning systems, contributes to open source, and co-authored a MERCon 2026 paper nominated for Best Paper.",
+    "Thevindu Fernando – Computer Science & Engineering undergraduate at the University of Moratuwa, Sri Lanka. Software Engineer Intern at Axienta (Vendix AI), AI/full-stack builder, open-source contributor, MERCon 2026 Best Paper nominee and national-level swimmer.",
   location: "Colombo, Sri Lanka",
   photo: "/images/profile/thevindu-fernando.jpg",
   cv: "/cv/Thevindu_Fernando_CV.pdf",
@@ -33,12 +33,13 @@ export const SOCIALS: { key: SocialKey; label: string; handle: string; url: stri
   { key: "medium", label: "Medium", handle: "@thevindufernando0315", url: "https://medium.com/@thevindufernando0315" },
   { key: "hackerrank", label: "HackerRank", handle: "thevindufernando", url: "https://www.hackerrank.com/profile/thevindufernando" },
   { key: "instagram", label: "Instagram", handle: "@fernando_thevindu", url: "https://www.instagram.com/fernando_thevindu/" },
-  { key: "youtube", label: "YouTube", handle: "Fritz Kunz Trophy", url: "https://www.youtube.com/watch?v=4QBQeXTYpYI" },
+  { key: "youtube", label: "YouTube", handle: "@ThevinduFernando", url: "https://www.youtube.com/@ThevinduFernando" },
 ];
 
 // Profile pages that identify the same person (for Google's knowledge graph).
-// The YouTube link is a single video, not a channel, so it is left out here.
-export const SAME_AS = SOCIALS.filter((s) => s.key !== "youtube").map((s) => s.url);
+export const SAME_AS = SOCIALS.map((s) => s.url);
+
+export const YOUTUBE_CHANNEL = "https://www.youtube.com/@ThevinduFernando";
 
 export const FEATURED_VIDEO = {
   id: "4QBQeXTYpYI",

@@ -1,13 +1,17 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { ExternalLink, FileText, Github, Globe } from "lucide-react";
+import { ExternalLink, FileText, Github, Globe, MousePointerClick } from "lucide-react";
 import {
   featuredProjects,
   liveProjects,
   moreProjects,
+  shotsFor,
   type Project,
 } from "@/data/projects";
+import { demoSlugs } from "@/data/demos";
+import ProjectGallery from "./ProjectGallery";
 
 function Links({ p }: { p: Project }) {
   const cls =
@@ -18,6 +22,11 @@ function Links({ p }: { p: Project }) {
         <a href={p.live} target="_blank" rel="noopener" className={`${cls} text-accent`}>
           <Globe size={15} /> Live site
         </a>
+      )}
+      {demoSlugs.has(p.slug) && (
+        <Link href={`/demos/${p.slug}`} className={`${cls} text-accent`}>
+          <MousePointerClick size={15} /> Interactive demo
+        </Link>
       )}
       {p.github && (
         <a href={p.github} target="_blank" rel="noopener" className={cls}>
@@ -38,29 +47,13 @@ function Links({ p }: { p: Project }) {
 
 function Cover({ p, tall }: { p: Project; tall?: boolean }) {
   const ratio = tall ? "aspect-[16/10]" : "aspect-[16/9]";
-  if (!p.image) {
-    return (
-      <div
-        className={`${ratio} relative border-b border-border bg-gradient-to-br from-accent/15 via-bg-elevated to-bg-surface flex items-end p-5`}
-      >
-        <span className="font-[family-name:var(--font-display)] text-2xl font-bold text-text/20">
-          {p.title}
-        </span>
-      </div>
-    );
-  }
+  const shots = shotsFor(p.slug);
+  if (shots.length) return <ProjectGallery title={p.title} shots={shots} ratio={ratio} />;
   return (
-    <div className={`${ratio} relative overflow-hidden border-b border-border bg-bg-elevated`}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={p.image}
-        alt={`${p.title} — screenshot`}
-        loading="lazy"
-        decoding="async"
-        width={1440}
-        height={900}
-        className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-      />
+    <div
+      className={`${ratio} relative border-b border-border bg-gradient-to-br from-accent/15 via-bg-elevated to-bg-surface flex items-end p-5`}
+    >
+      <span className="font-[family-name:var(--font-display)] text-2xl font-bold text-text/20">{p.title}</span>
     </div>
   );
 }
@@ -73,7 +66,7 @@ function ProjectCard({ p, index, large }: { p: Project; index: number; large?: b
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.45, delay: Math.min(index * 0.05, 0.25) }}
-      className="group relative border border-border bg-bg-surface overflow-hidden flex flex-col hover:border-accent/50 transition-colors"
+      className="group relative scroll-mt-24 border border-border bg-bg-surface overflow-hidden flex flex-col hover:border-accent/50 transition-colors"
     >
       <Cover p={p} tall={large} />
       <div className="flex flex-col flex-1 p-6">

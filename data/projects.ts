@@ -5,7 +5,6 @@ export type Project = {
   description: string;
   role?: string;
   tags: string[];
-  image?: string;
   github?: string;
   live?: string;
   paper?: string;
@@ -13,7 +12,13 @@ export type Project = {
   context?: string;
 };
 
-const img = (slug: string) => `/images/projects/${slug}.jpg`;
+import media from "./project-media.json";
+
+export type Shot = { src: string; caption: string };
+
+/** Screenshots for a project or app, home page first (see data/project-media.json). */
+export const shotsFor = (...slugs: string[]): Shot[] =>
+  slugs.flatMap((s) => (media as Record<string, Shot[]>)[s] ?? []);
 
 /** Projects listed on the CV, shown first. */
 export const featuredProjects: Project[] = [
@@ -22,10 +27,9 @@ export const featuredProjects: Project[] = [
     title: "LearnMate AI",
     tagline: "AI study platform for Sri Lankan legal education",
     description:
-      "Turns dense Sri Lankan legal PDFs into grounded Q&A, summaries and MCQs. Qwen 2.5 is fine-tuned with LoRA/PEFT on a legal corpus, a Qdrant RAG layer grounds every answer, and a Gemini fallback keeps the system answering when the fine-tuned model underperforms.",
-    role: "Owned the ML / fine-tuning track: dataset pipeline, LoRA setup, evaluation and the offline MLOps lifecycle.",
+      "Turns dense Sri Lankan legal PDFs, Word, PowerPoint and LaTeX files into grounded Q&A, summaries, flashcards and MCQs. Qwen 2.5 is fine-tuned with LoRA/PEFT on a legal corpus, a Qdrant RAG layer grounds every answer, and a Gemini fallback keeps the system answering when the fine-tuned model underperforms.",
+    role: "Owned the ML / fine-tuning track: dataset pipeline, LoRA setup, evaluation and the offline MLOps lifecycle. Merged PRs on ingestion and the hosted fast path.",
     tags: ["Python", "FastAPI", "React", "Qwen 2.5", "LoRA/PEFT", "Qdrant", "LangChain"],
-    image: img("learnmate-ai"),
     github: "https://github.com/LearnMateAI/project",
     context: "Semester 5 team project · ongoing",
   },
@@ -37,7 +41,6 @@ export const featuredProjects: Project[] = [
       "Built for the SLTDA Start-Up Competition 2026. Conversational trip planning (voice or chat, multilingual), crowd-aware itineraries that steer visitors away from overcrowded sites, and a marketplace of verified local operators bookable over WhatsApp.",
     role: "Owned the full-stack MVP: itinerary and crowd engine, marketplace booking flow and admin forecast dashboard.",
     tags: ["TypeScript", "Next.js", "FastAPI", "PostgreSQL", "Redis"],
-    image: img("ceylonguide-ai"),
     github: "https://github.com/ThevinduFernando2003/CeylonGuide-AI",
     context: "SLTDA Start-Up Competition 2026",
   },
@@ -49,7 +52,6 @@ export const featuredProjects: Project[] = [
       "Built in 12 hours with Team Dream4: symptom triage with emergency screening, doctor booking, medicine price comparison and OCR-based prescription review — with no diagnosis. CrewAI and Pydantic AI agents, RAG specialty grounding over ChromaDB, multilingual Streamlit UI.",
     role: "Implemented chat orchestration, emergency screening, RAG specialty grounding and the Streamlit UI shell.",
     tags: ["Python", "Streamlit", "CrewAI", "Pydantic AI", "ChromaDB"],
-    image: img("medbridge-ai"),
     github: "https://github.com/ThevinduFernando2003/MedBridge-Dream4",
     context: "AgenTrix 2026 hackathon",
   },
@@ -58,10 +60,9 @@ export const featuredProjects: Project[] = [
     title: "AgriSenseNet (Cropwise)",
     tagline: "Precision-agriculture IoT platform",
     description:
-      "ESP32 sensors stream over MQTT → Kafka into a FastAPI backend, with LSTM/XGBoost forecasting, a React dashboard and a Flutter app. Keycloak handles auth; Terraform, Ansible and ArgoCD handle deployment.",
+      "A full stack spread over 25+ repositories. ESP32 sensors stream over MQTT, bridged to Kafka in Go, into a FastAPI backend with InfluxDB. Soil-moisture LSTM, crop-yield LSTM + XGBoost and FAO-56 evapotranspiration models are tracked in MLflow, with a Next.js dashboard and Flutter and Kotlin mobile apps. Keycloak handles auth; Terraform, Ansible and ArgoCD handle deployment.",
     role: "Automation & Testing: rain-aware smart irrigation scheduling, a 150+ line backend test suite and water-analytics tooling.",
     tags: ["React", "FastAPI", "Flutter", "Kafka", "Keycloak", "Pytest"],
-    image: img("agrisensenet"),
     github: "https://github.com/AgriSenseNet/agri-dashboard",
     context: "Semester 4 group project",
   },
@@ -74,19 +75,8 @@ export const featuredProjects: Project[] = [
     role: "Frontend development.",
     tags: ["MySQL", "Node.js", "Express", "Bootstrap 5", "Chart.js"],
     github: "https://github.com/ThevinduFernando2003/Hospital-Management-System",
+    live: "https://clinicpr0.web.app",
     context: "Semester 3 DBMS project",
-  },
-  {
-    slug: "cyclone-ditwah",
-    title: "Cyclone Ditwah × Colombo Stock Exchange",
-    tagline: "Published research — MERCon 2026, Best Paper nominee",
-    description:
-      "Event study of 71,044 daily records across 289 CSE-listed stocks: market-model regressions for 203 stocks in 19 sectors, cumulative abnormal returns, and parametric (t-test) and non-parametric (Wilcoxon) significance testing. Joint first author.",
-    tags: ["Python", "Pandas", "Statistics", "Event Study", "Research"],
-    image: img("cyclone-ditwah"),
-    paper: "/papers/cyclone-ditwah-cse-event-study.pdf",
-    github: "https://github.com/dehanf/Disaster-Shock-Market-Response",
-    context: "MERCon 2026",
   },
 ];
 
@@ -99,7 +89,6 @@ export const liveProjects: Project[] = [
     description:
       "Every visitor gets a unique number, in order. Lock-free atomic allocation with a Redis Lua script on Upstash, prime-based themes, milestone fireworks and a flingable number.",
     tags: ["Next.js", "TypeScript", "Upstash Redis", "Lua"],
-    image: img("one-in-a-million"),
     live: "https://one-in-a-million-nine.vercel.app",
     github: "https://github.com/ThevinduFernando2003/one-in-a-million",
   },
@@ -110,9 +99,18 @@ export const liveProjects: Project[] = [
     description:
       "Officials upload result PDFs, verify the extracted table and publish to auto-updating leaderboards. Built from experience running university swim meets.",
     tags: ["Next.js", "TypeScript", "PDF parsing", "Realtime"],
-    image: img("swim-scoring"),
     live: "https://swim-scoring-app.vercel.app",
     github: "https://github.com/ThevinduFernando2003/Swim-scoring-App",
+  },
+  {
+    slug: "games-hub",
+    title: "Games Hub",
+    tagline: "50 survival-style mind games in the browser",
+    description:
+      "An unofficial fan collection of 50 game-show style mind games plus a canvas arcade game. Every game has five levels and plays solo against bots or pass-the-phone with friends; installable as an offline PWA or Android app.",
+    tags: ["JavaScript", "PWA", "Canvas", "Game AI"],
+    live: "https://games-hub-blue.vercel.app/#/",
+    status: "Private repository",
   },
 ];
 
@@ -124,7 +122,6 @@ export const moreProjects: Project[] = [
     tagline: "Live sports scores, news and fantasy rosters",
     description: "Real-time multi-sport tracker with live match tickers, aggregated stories, a followed-teams feed and a fantasy pitch builder.",
     tags: ["Next.js", "TypeScript", "Realtime", "Tailwind CSS"],
-    image: img("sports-tracker"),
     status: "Private repository",
   },
   {
@@ -133,7 +130,6 @@ export const moreProjects: Project[] = [
     tagline: "Production-style patient management system",
     description: "Admin console for patient records with role-based access for administrators, doctors and receptionists behind gateway-secured APIs.",
     tags: ["Java", "Spring", "React", "Vite", "RBAC"],
-    image: img("medihealthmanager"),
     status: "Private repository",
   },
   {
@@ -191,7 +187,6 @@ export const moreProjects: Project[] = [
     tagline: "10 mini-games in the browser",
     description: "Pong, Snake, Flappy Bird, Minesweeper, 2048, Tetris and more — local high scores, no install.",
     tags: ["JavaScript", "Canvas", "Game Dev"],
-    image: img("side-game"),
     github: "https://github.com/ThevinduFernando2003/Side_game",
   },
   {
@@ -200,7 +195,6 @@ export const moreProjects: Project[] = [
     tagline: "Personal new-tab page extension",
     description: "Greeting, motto, themes, shortcuts, a to-do list and a pomodoro timer in a Chrome new tab.",
     tags: ["JavaScript", "Chrome Extension"],
-    image: img("custom-chrome-tab"),
     github: "https://github.com/ThevinduFernando2003/custom-chrome-tab",
   },
   {
@@ -245,10 +239,18 @@ export type Organization = {
   built: string[];
   myRole: string;
   stack: string[];
-  cover?: string;
-  screenshots: { src: string; caption: string }[];
+  /** Screenshot sets (by slug) shown for this organization, in order. */
+  apps: string[];
   repo?: string;
+  /** Another team project described in full in the Projects section. */
+  seeAlso?: { slug: string; title: string };
 };
+
+/** Organizations whose one project is described in full in the Projects section. */
+export const linkedOrganizations = [
+  { name: "AgriSenseNet", github: "https://github.com/AgriSenseNet", slug: "agrisensenet" },
+  { name: "LearnMateAI", github: "https://github.com/LearnMateAI", slug: "learnmate-ai" },
+];
 
 /** Team organisations on GitHub. */
 export const organizations: Organization[] = [
@@ -264,71 +266,25 @@ export const organizations: Organization[] = [
       "Edge agent: YOLOv8 + OpenCV tripwires and ALPR on ~LKR 6,000 Smart Gate-Cams",
       "FastAPI services for REST, WebSockets, PayHere payments and an occupancy forecaster",
     ],
+    apps: ["park-ceylon-driver", "park-ceylon-operator"],
     myRole: "Team member — full-stack and ML.",
     stack: ["Next.js", "FastAPI", "YOLOv8", "OpenCV", "PostGIS", "Redis", "Terraform"],
-    cover: img("park-ceylon"),
-    screenshots: [
-      { src: img("park-ceylon"), caption: "Driver app" },
-      { src: img("park-ceylon-operator"), caption: "Operator console" },
-    ],
   },
   {
     name: "Team Dream4",
     github: "https://github.com/TeamDream4",
     event: "Hemas AITHON 2026 (Top 30) · AgenTrix 2026",
     summary:
-      "Hackathon team. HemasSCRG is an AI supply-chain risk platform for Atlas Axillia that uses Relational Graph Convolutional Networks to predict how disruptions cascade. MedBridge AI is our AgenTrix healthcare navigator.",
+      "Hackathon team. HemasSCRG is an AI supply-chain risk platform for Atlas Axillia that uses Relational Graph Convolutional Networks to predict how disruptions cascade.",
     built: [
       "R-GCN model predicting disruption cascades across the supplier graph",
       "Live risk topology, 'What-If' simulation and 28-day forecasting",
-      "MedBridge AI: multi-agent triage, booking and prescription review",
     ],
+    apps: ["hemas-scrg"],
+    seeAlso: { slug: "medbridge-ai", title: "MedBridge AI" },
     myRole: "Team member — ML pipeline, agent orchestration and UI.",
     stack: ["Python", "PyTorch Geometric", "R-GCN", "Streamlit", "CrewAI"],
-    cover: img("hemas-scrg"),
-    screenshots: [
-      { src: img("hemas-scrg"), caption: "HemasSCRG" },
-      { src: img("medbridge-ai"), caption: "MedBridge AI" },
-    ],
     repo: "https://github.com/TeamDream4/Hemas_Project",
-  },
-  {
-    name: "AgriSenseNet",
-    github: "https://github.com/AgriSenseNet",
-    event: "Semester 4 group project · University of Moratuwa",
-    summary:
-      "A full precision-agriculture stack spread over 25+ repositories: firmware, streaming, ML, dashboards, mobile and infrastructure.",
-    built: [
-      "ESP32 sensor firmware publishing over MQTT, bridged to Kafka in Go",
-      "Soil-moisture LSTM, crop-yield LSTM + XGBoost and FAO-56 evapotranspiration models with MLflow",
-      "Next.js dashboard, Flutter and Kotlin mobile apps",
-      "Terraform, Ansible and ArgoCD GitOps deployment",
-    ],
-    myRole: "Automation & Testing — irrigation logic and backend test suite.",
-    stack: ["ESP32", "MQTT", "Kafka", "FastAPI", "InfluxDB", "MLflow", "Flutter"],
-    cover: img("agrisensenet"),
-    screenshots: [{ src: img("agrisensenet"), caption: "Farm dashboard" }],
-    repo: "https://github.com/AgriSenseNet/agri-dashboard",
-  },
-  {
-    name: "LearnMateAI",
-    github: "https://github.com/LearnMateAI",
-    event: "Semester 5 · Software engineering project",
-    summary:
-      "AI study platform for Sri Lankan legal education — upload lecture notes and get summaries, flashcards, quizzes and a chat assistant grounded in your own content.",
-    built: [
-      "Ingest path for PDF, Word, PowerPoint and LaTeX",
-      "Qwen 2.5 LoRA fine-tune with Gemini fallback and a hosted fast path",
-      "Qdrant retrieval for grounded answers",
-    ],
-    myRole: "ML / fine-tuning lead; merged PRs on ingestion and the hosted fast path.",
-    stack: ["FastAPI", "React", "MongoDB", "Qdrant", "Qwen 2.5"],
-    cover: img("learnmate-ai"),
-    screenshots: [
-      { src: img("learnmate-ai"), caption: "Document library" },
-      { src: img("learnmate-ai-chat"), caption: "Grounded chat with page citations" },
-    ],
-    repo: "https://github.com/LearnMateAI/project",
   },
 ];
 
@@ -370,6 +326,14 @@ export const contributions: Contribution[] = [
     prs: [
       { title: "fix(tools): keep git_log count between 1 and 50", url: "https://github.com/Nano-Collective/nanocoder/pull/2454", state: "merged" },
       { title: "refactor(tools): use normalizeMaxResults for git_log count", url: "https://github.com/Nano-Collective/nanocoder/pull/2475", state: "merged" },
+    ],
+  },
+  {
+    repo: "pymc-devs/pymc",
+    repoUrl: "https://github.com/pymc-devs/pymc",
+    about: "Bayesian modelling and probabilistic programming in Python.",
+    prs: [
+      { title: "Keep normal_lcdf gradient finite at infinite x", url: "https://github.com/pymc-devs/pymc/pull/8683", state: "open" },
     ],
   },
   {
@@ -424,7 +388,7 @@ export const experience: Experience[] = [
   {
     role: "Software Engineer Intern",
     org: "Axienta (Pvt) Ltd · Vendix AI (Pvt) Ltd",
-    period: "2026 – Present",
+    period: "Nov 2026 – Present",
     location: "Nawala, Koswatta",
     points: [
       "Quality engineering on Vendix SFA, a sales-force automation platform: test design and execution across tenant, AI chat assistant and ERP/SAP integration modules.",

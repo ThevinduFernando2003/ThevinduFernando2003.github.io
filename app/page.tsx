@@ -6,6 +6,8 @@ import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Organizations from "@/components/Organizations";
 import OpenSource from "@/components/OpenSource";
+import Publications from "@/components/Publications";
+import Writing from "@/components/Writing";
 import AchievementsSection from "@/components/AchievementsSection";
 import Contact from "@/components/Contact";
 import achievements from "@/data/achievements.json";
@@ -21,7 +23,9 @@ export default function Home() {
       <Experience />
       <Projects />
       <Organizations />
+      <Publications />
       <OpenSource />
+      <Writing />
       <Timeline />
       <AchievementsSection
         achievements={achievements as Achievement[]}

@@ -9,7 +9,7 @@ export default function OpenSource() {
   const merged = all.filter((p) => p.state === "merged").length;
 
   return (
-    <section id="open-source" className="relative py-24 md:py-32">
+    <section id="open-source" className="relative py-24 md:py-32 bg-bg-elevated">
       <div className="mx-auto max-w-6xl px-6">
         <p className="text-sm tracking-[0.25em] uppercase text-accent mb-3">Open Source</p>
         <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-bold tracking-tight mb-4">

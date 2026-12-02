@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
+    "prebuild": "node scripts/fetch-medium.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "medium": "node scripts/fetch-medium.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.12",

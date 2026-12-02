@@ -1,8 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Users } from "lucide-react";
-import { organizations } from "@/data/projects";
+import { ArrowRight, Github, Users } from "lucide-react";
+import { linkedOrganizations, organizations, shotsFor } from "@/data/projects";
+import ProjectGallery from "./ProjectGallery";
 
 export default function Organizations() {
   return (
@@ -28,38 +29,8 @@ export default function Organizations() {
               transition={{ duration: 0.5 }}
               className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start"
             >
-              <div className={i % 2 ? "lg:order-2" : ""}>
-                {o.cover ? (
-                  <div className="relative aspect-[16/10] overflow-hidden border border-border bg-bg-surface">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={o.cover}
-                      alt={`${o.name} — screenshot`}
-                      loading="lazy"
-                      decoding="async"
-                      className="absolute inset-0 h-full w-full object-cover object-top"
-                    />
-                  </div>
-                ) : null}
-                {o.screenshots.length > 1 && (
-                  <div className="mt-3 grid grid-cols-2 gap-3">
-                    {o.screenshots.slice(1).map((s) => (
-                      <figure key={s.src} className="border border-border bg-bg-surface">
-                        <div className="relative aspect-[16/10] overflow-hidden">
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img
-                            src={s.src}
-                            alt={`${o.name} — ${s.caption}`}
-                            loading="lazy"
-                            decoding="async"
-                            className="absolute inset-0 h-full w-full object-cover object-top"
-                          />
-                        </div>
-                        <figcaption className="px-3 py-2 text-xs text-text-dim">{s.caption}</figcaption>
-                      </figure>
-                    ))}
-                  </div>
-                )}
+              <div className={`border border-border bg-bg-surface pb-3 ${i % 2 ? "lg:order-2" : ""}`}>
+                <ProjectGallery title={o.name} shots={shotsFor(...o.apps)} />
               </div>
 
               <div>
@@ -74,6 +45,11 @@ export default function Organizations() {
                     <li key={b}>{b}</li>
                   ))}
                 </ul>
+                {o.seeAlso && (
+                  <a href={`#project-${o.seeAlso.slug}`} className="mt-4 inline-flex items-center gap-1.5 text-sm text-accent hover:underline">
+                    Also by this team: {o.seeAlso.title} <ArrowRight size={14} />
+                  </a>
+                )}
                 <p className="mt-5 text-sm text-text-muted flex gap-2">
                   <Users size={16} className="text-accent shrink-0 mt-0.5" aria-hidden />
                   <span>
@@ -102,6 +78,22 @@ export default function Organizations() {
             </motion.article>
           ))}
         </div>
+
+        <ul className="mt-16 border-t border-border">
+          {linkedOrganizations.map((o) => (
+            <li key={o.slug} className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-border py-4 text-sm">
+              <span className="font-medium text-text">{o.name}</span>
+              <span className="flex flex-wrap gap-5">
+                <a href={`#project-${o.slug}`} className="inline-flex items-center gap-1.5 text-accent hover:underline">
+                  See project <ArrowRight size={14} />
+                </a>
+                <a href={o.github} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 text-text-muted hover:text-accent">
+                  <Github size={15} /> Organization
+                </a>
+              </span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

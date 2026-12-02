@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import {
   ChevronLeft,
   ChevronRight,
@@ -48,20 +47,29 @@ export default function AchievementDataTable({ achievements }: Props) {
   const [page, setPage] = useState(1);
   const [mediaTarget, setMediaTarget] = useState<Achievement | null>(null);
 
+  // Every row is rendered, and rows off the current page are only hidden, so the
+  // static HTML holds the complete record for search engines.
+  const sorted = useMemo(
+    () =>
+      [...achievements].sort(
+        (a, b) => Number(b.year) - Number(a.year) || a.title.localeCompare(b.title, "en")
+      ),
+    [achievements]
+  );
+
   const eraAchievements = useMemo(
     () =>
-      achievements.filter((a) =>
+      sorted.filter((a) =>
         era === "University"
           ? Number(a.year) >= UNIVERSITY_START_YEAR
           : Number(a.year) < UNIVERSITY_START_YEAR
       ),
-    [achievements, era]
+    [sorted, era]
   );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return eraAchievements
-      .filter((a) => {
+    return eraAchievements.filter((a) => {
         const matchesFilter =
           era === "University" ||
           filter === "All" ||
@@ -73,15 +81,15 @@ export default function AchievementDataTable({ achievements }: Props) {
           a.description.toLowerCase().includes(q) ||
           a.year.includes(q);
         return matchesFilter && matchesQuery;
-      })
-      .sort((a, b) => Number(b.year) - Number(a.year) || a.title.localeCompare(b.title));
+      });
   }, [eraAchievements, era, filter, query]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const currentPage = Math.min(page, totalPages);
-  const pageRows = filtered.slice(
-    (currentPage - 1) * PAGE_SIZE,
-    currentPage * PAGE_SIZE
+  const visibleIds = new Set(
+    filtered
+      .slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
+      .map((a) => a.id)
   );
 
   const changeEra = (e: Era) => {
@@ -189,8 +197,7 @@ export default function AchievementDataTable({ achievements }: Props) {
             </tr>
           </thead>
           <tbody>
-            <AnimatePresence mode="popLayout">
-              {pageRows.length === 0 ? (
+              {filtered.length === 0 && (
                 <tr>
                   <td
                     colSpan={5}
@@ -199,16 +206,13 @@ export default function AchievementDataTable({ achievements }: Props) {
                     No achievements match your filters.
                   </td>
                 </tr>
-              ) : (
-                pageRows.map((row) => {
+              )}
+              {sorted.map((row) => {
                   const hasMedia = (row.media?.length ?? 0) > 0;
                   return (
-                    <motion.tr
+                    <tr
                       key={row.id}
-                      layout
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      exit={{ opacity: 0 }}
+                      hidden={!visibleIds.has(row.id)}
                       className="border-b border-border last:border-0 hover:bg-bg-elevated/60 transition-colors"
                     >
                       <td className="px-4 py-3.5 text-accent font-mono text-xs">
@@ -242,11 +246,9 @@ export default function AchievementDataTable({ achievements }: Props) {
                           <span className="text-xs text-text-dim/50">—</span>
                         )}
                       </td>
-                    </motion.tr>
+                    </tr>
                   );
-                })
-              )}
-            </AnimatePresence>
+              })}
           </tbody>
         </table>
       </div>

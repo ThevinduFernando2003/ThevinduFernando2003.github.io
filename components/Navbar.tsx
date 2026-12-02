@@ -8,8 +8,11 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
+  { href: "/demos", label: "Demos" },
   { href: "#teams", label: "Teams" },
+  { href: "#publications", label: "Research" },
   { href: "#open-source", label: "Open Source" },
+  { href: "#writing", label: "Writing" },
   { href: "#achievements", label: "Achievements" },
   { href: "#contact", label: "Contact" },
 ];
@@ -40,7 +43,7 @@ export default function Navbar() {
           TF<span className="text-accent">.</span>
         </a>
 
-        <ul className="hidden lg:flex items-center gap-6">
+        <ul className="hidden xl:flex items-center gap-6">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -57,13 +60,13 @@ export default function Navbar() {
           href="/cv/Thevindu_Fernando_CV.pdf"
           target="_blank"
           rel="noopener"
-          className="hidden lg:inline-flex border border-accent/60 px-3 py-1.5 text-xs uppercase tracking-wider text-accent hover:bg-accent/10 transition-colors"
+          className="hidden xl:inline-flex border border-accent/60 px-3 py-1.5 text-xs uppercase tracking-wider text-accent hover:bg-accent/10 transition-colors"
         >
           CV
         </a>
 
         <button
-          className="lg:hidden text-text"
+          className="xl:hidden text-text"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -77,7 +80,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            className="lg:hidden border-t border-border bg-bg/95 backdrop-blur-md"
+            className="xl:hidden border-t border-border bg-bg/95 backdrop-blur-md"
           >
             <ul className="flex flex-col px-6 py-4 gap-4">
               {links.map((l) => (

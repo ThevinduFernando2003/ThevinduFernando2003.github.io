@@ -29,7 +29,7 @@ const highlights = [
     title: "Athletic Pinnacle",
     points: [
       "University Colours for Swimming — UoM (2024 & 2025)",
-      "Anada Padma Award for Swimming 2020–2021",
+      "Ananda Padma Award for Swimming 2020–2021",
       "1st Place — 400m Freestyle, XLVI National Sports Festival",
       "School Colours & Western Province Colours",
     ],

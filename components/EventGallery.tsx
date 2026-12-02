@@ -18,7 +18,9 @@ export default function EventGallery({ items }: Props) {
   const [limit, setLimit] = useState(12);
   const cats = ["All", ...Array.from(new Set(items.map((i) => i.category)))];
   const filtered = cat === "All" ? items : items.filter((i) => i.category === cat);
-  const shown = filtered.slice(0, limit);
+  // All items are rendered, and those not shown are only hidden, so every caption is
+  // in the static HTML. Hidden lazy images are not downloaded.
+  const position = new Map(filtered.slice(0, limit).map((item, i) => [item.id, i]));
 
   const modalMedia: MediaItem[] = active
     ? [{ type: active.type, url: active.url, caption: active.caption }]
@@ -118,9 +120,12 @@ export default function EventGallery({ items }: Props) {
           ))}
         </div>
         <div className="masonry">
-          {shown.map((item, i) => (
+          {items.map((item) => {
+            const i = position.get(item.id) ?? 0;
+            return (
             <motion.button
               key={item.id}
+              hidden={!position.has(item.id)}
               type="button"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -178,7 +183,8 @@ export default function EventGallery({ items }: Props) {
                 </div>
               </div>
             </motion.button>
-          ))}
+            );
+          })}
         </div>
         {filtered.length > limit && (
           <div className="mt-6 text-center">
