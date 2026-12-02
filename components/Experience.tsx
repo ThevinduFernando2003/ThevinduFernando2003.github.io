@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Briefcase } from "lucide-react";
+import { Briefcase, Youtube } from "lucide-react";
 import { experience } from "@/data/projects";
 
 export default function Experience() {
@@ -45,6 +45,17 @@ export default function Experience() {
                   <li key={pt}>{pt}</li>
                 ))}
               </ul>
+              {e.links?.map((l) => (
+                <a
+                  key={l.url}
+                  href={l.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="mt-4 inline-flex items-center gap-1.5 text-sm text-accent hover:underline"
+                >
+                  <Youtube size={15} aria-hidden /> {l.label}
+                </a>
+              ))}
             </motion.li>
           ))}
         </ol>

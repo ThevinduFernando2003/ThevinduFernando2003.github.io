@@ -1879,5 +1879,29 @@
     "organization": "MoraXtreme",
     "description": "Participant at MoraXtreme 10.0.",
     "media": []
+  },
+  {
+    "id": "169",
+    "title": "Director — CIS Talks, Episode 01",
+    "category": "Leadership",
+    "year": "2026",
+    "organization": "IEEE CIS Student Branch Chapter, University of Moratuwa",
+    "description": "Directed the first episode of CIS Talks, the chapter's video series, as Vice Chairman. Published October 2026.",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://www.youtube.com/watch?v=PYVfyaUeCYg",
+        "caption": "CIS Talks — Episode 01, IEEE CIS Student Branch Chapter, University of Moratuwa"
+      }
+    ]
+  },
+  {
+    "id": "170",
+    "title": "MindModels — IEEE CIS",
+    "category": "Leadership",
+    "year": "2026",
+    "organization": "IEEE Computational Intelligence Society",
+    "description": "IEEE CIS project introducing AI and machine learning to school students.",
+    "media": []
   }
 ]

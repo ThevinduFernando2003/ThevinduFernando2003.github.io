@@ -7,6 +7,13 @@
     "category": "Academics"
   },
   {
+    "id": "cis-talks-01",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=PYVfyaUeCYg",
+    "caption": "CIS Talks Episode 01 — directed for IEEE CIS, University of Moratuwa (video)",
+    "category": "University"
+  },
+  {
     "id": "uom-colours-2024",
     "type": "image",
     "url": "/images/gallery/uom-colours-2024.jpg",

@@ -382,6 +382,7 @@ export type Experience = {
   period: string;
   location?: string;
   points: string[];
+  links?: { label: string; url: string }[];
 };
 
 export const experience: Experience[] = [
@@ -400,7 +401,12 @@ export const experience: Experience[] = [
     role: "Vice Chairman",
     org: "IEEE Computational Intelligence Society — UoM Student Branch",
     period: "Mar 2026 – Present",
-    points: ["Executive committee: chapter strategy, events and member engagement for the 2026/27 term."],
+    points: [
+      "Executive committee: chapter strategy, events and member engagement for the 2026/27 term.",
+      "Directed Episode 01 of CIS Talks, the chapter's video series.",
+      "MindModels: IEEE CIS project introducing AI and machine learning to school students.",
+    ],
+    links: [{ label: "Watch CIS Talks — Episode 01", url: "https://www.youtube.com/watch?v=PYVfyaUeCYg" }],
   },
   {
     role: "Director of School Affairs",
