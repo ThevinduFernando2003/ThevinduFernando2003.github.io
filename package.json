@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "medium": "node scripts/fetch-medium.mjs"
+    "medium": "node scripts/fetch-medium.mjs",
+    "resume": "node scripts/build-resume.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.12",

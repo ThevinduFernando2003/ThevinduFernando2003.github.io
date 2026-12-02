@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, FileDown, Mail } from "lucide-react";
+import { ArrowDown, FileDown, FileText, Mail } from "lucide-react";
 import SocialIcon from "./SocialIcon";
 import { PERSON, SOCIALS } from "@/lib/site";
 
@@ -78,6 +78,13 @@ export default function Hero() {
           >
             View Projects
             <ArrowDown size={16} className="group-hover:translate-y-0.5 transition-transform" />
+          </a>
+          <a
+            href={PERSON.resume}
+            className="inline-flex items-center gap-2 border border-accent/60 text-accent px-7 py-3.5 hover:bg-accent/10 transition-colors"
+          >
+            <FileText size={16} />
+            Resume
           </a>
           <a
             href={PERSON.cv}

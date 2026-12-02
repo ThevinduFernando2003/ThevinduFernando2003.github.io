@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
+    { url: `${SITE_URL}/resume/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/cv/Thevindu_Fernando_CV.pdf`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/papers/cyclone-ditwah-cse-event-study.pdf`, lastModified: now, changeFrequency: "yearly", priority: 0.7 },
   ];

@@ -9,6 +9,8 @@ export const PERSON = {
   location: "Colombo, Sri Lanka",
   photo: "/images/profile/thevindu-fernando.jpg",
   cv: "/cv/Thevindu_Fernando_CV.pdf",
+  resume: "/resume/",
+  resumePdf: "/resume/Thevindu_Fernando_Resume.pdf",
 };
 
 export const EMAILS = {

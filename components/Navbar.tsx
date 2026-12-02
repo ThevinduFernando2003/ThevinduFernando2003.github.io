@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { PERSON } from "@/lib/site";
 
 const links = [
   { href: "#about", label: "About" },
@@ -56,14 +57,14 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <a
-          href="/cv/Thevindu_Fernando_CV.pdf"
-          target="_blank"
-          rel="noopener"
-          className="hidden xl:inline-flex border border-accent/60 px-3 py-1.5 text-xs uppercase tracking-wider text-accent hover:bg-accent/10 transition-colors"
-        >
-          CV
-        </a>
+        <div className="hidden xl:flex items-center gap-2">
+          <a href={PERSON.resume} className="border border-accent/60 px-3 py-1.5 text-xs uppercase tracking-wider text-accent hover:bg-accent/10 transition-colors">
+            Resume
+          </a>
+          <a href={PERSON.cv} target="_blank" rel="noopener" className="border border-accent/60 px-3 py-1.5 text-xs uppercase tracking-wider text-accent hover:bg-accent/10 transition-colors">
+            CV
+          </a>
+        </div>
 
         <button
           className="xl:hidden text-text"
@@ -94,6 +95,12 @@ export default function Navbar() {
                   </a>
                 </li>
               ))}
+              <li className="flex gap-6 border-t border-border pt-4 text-accent">
+                <a href={PERSON.resume}>Resume</a>
+                <a href={PERSON.cv} target="_blank" rel="noopener">
+                  CV
+                </a>
+              </li>
             </ul>
           </motion.div>
         )}
