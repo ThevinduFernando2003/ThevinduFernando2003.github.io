@@ -62,13 +62,13 @@ export default function Contact() {
               rel="noopener"
               className="mt-8 inline-flex items-center gap-2 bg-accent text-bg px-5 py-2.5 text-sm font-medium hover:scale-[1.02] transition-transform"
             >
-              <FileDown size={16} /> Download CV (PDF)
+              <FileDown size={16} /> One-page CV (PDF)
             </a>
             <a
               href={PERSON.resume}
               className="mt-3 sm:ml-3 inline-flex items-center gap-2 border border-accent/60 text-accent px-5 py-2.5 text-sm font-medium hover:bg-accent/10 transition-colors"
             >
-              One-page resume
+              Full resume
             </a>
 
             <h3 className="mt-10 text-xs uppercase tracking-widest text-text-dim">Find me online</h3>
