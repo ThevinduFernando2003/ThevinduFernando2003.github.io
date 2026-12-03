@@ -23,6 +23,7 @@ export type SocialKey =
   | "github"
   | "linkedin"
   | "medium"
+  | "kaggle"
   | "hackerrank"
   | "scholar"
   | "orcid"
@@ -37,6 +38,7 @@ export const SOCIALS: { key: SocialKey; label: string; handle: string; url: stri
   { key: "orcid", label: "ORCID", handle: "0009-0003-7084-5279", url: "https://orcid.org/0009-0003-7084-5279" },
   { key: "researchgate", label: "ResearchGate", handle: "Thevindu-Fernando", url: "https://www.researchgate.net/profile/Thevindu-Fernando" },
   { key: "medium", label: "Medium", handle: "@thevindufernando0315", url: "https://medium.com/@thevindufernando0315" },
+  { key: "kaggle", label: "Kaggle", handle: "thevifernando", url: "https://www.kaggle.com/thevifernando" },
   { key: "hackerrank", label: "HackerRank", handle: "thevindufernando", url: "https://www.hackerrank.com/profile/thevindufernando" },
   { key: "instagram", label: "Instagram", handle: "@fernando_thevindu", url: "https://www.instagram.com/fernando_thevindu/" },
   { key: "youtube", label: "YouTube", handle: "@ThevinduFernando", url: "https://www.youtube.com/@ThevinduFernando" },
