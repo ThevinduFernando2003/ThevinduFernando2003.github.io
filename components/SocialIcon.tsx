@@ -1,4 +1,4 @@
-import { BookOpen, Code2, FlaskConical, Github, Instagram, Linkedin, Youtube } from "lucide-react";
+import { BookOpen, Code2, Fingerprint, FlaskConical, Github, GraduationCap, Instagram, Linkedin, Youtube } from "lucide-react";
 import type { SocialKey } from "@/lib/site";
 
 const ICONS: Record<SocialKey, typeof Github> = {
@@ -6,6 +6,8 @@ const ICONS: Record<SocialKey, typeof Github> = {
   linkedin: Linkedin,
   medium: BookOpen,
   hackerrank: Code2,
+  scholar: GraduationCap,
+  orcid: Fingerprint,
   researchgate: FlaskConical,
   instagram: Instagram,
   youtube: Youtube,

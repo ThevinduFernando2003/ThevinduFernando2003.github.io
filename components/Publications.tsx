@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Award, BookOpen, Database, FileText, FlaskConical, Github } from "lucide-react";
+import { Award, BookOpen, Database, FileText, FlaskConical, Github, GraduationCap } from "lucide-react";
 
 const paper = {
   title:
@@ -28,6 +28,7 @@ const paper = {
     { label: "Read the paper (PDF)", href: "/papers/cyclone-ditwah-cse-event-study.pdf", icon: FileText, primary: true },
     { label: "Code & data", href: "https://github.com/dehanf/Disaster-Shock-Market-Response", icon: Github },
     { label: "Dataset on Hugging Face", href: "https://huggingface.co/datasets/tharu-jwd/cse-market-data", icon: Database },
+    { label: "Google Scholar", href: "https://scholar.google.com/citations?user=PvZ84I0AAAAJ&hl=en", icon: GraduationCap },
     { label: "ResearchGate", href: "https://www.researchgate.net/profile/Thevindu-Fernando", icon: FlaskConical },
     {
       label: "Plain-language story on Medium",
