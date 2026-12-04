@@ -43,3 +43,7 @@ data/*.mp4
 data/*.jpg
 data/*.jpeg
 data/*.png
+
+# blog drafts and cross-post exports stay on this machine (this repo is public)
+/content/drafts/
+/content/crosspost/

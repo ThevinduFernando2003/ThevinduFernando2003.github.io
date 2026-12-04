@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { BookOpen, ExternalLink, X } from "lucide-react";
 import posts from "@/data/medium.json";
@@ -94,6 +95,10 @@ export default function Writing() {
           >
             Medium
           </a>
+          . Project write-ups are on{" "}
+          <Link href="/blog/" className="text-accent hover:underline">
+            my blog
+          </Link>
           .
         </p>
 

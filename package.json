@@ -9,12 +9,14 @@
     "start": "next start",
     "lint": "next lint",
     "medium": "node scripts/fetch-medium.mjs",
+    "blog": "node scripts/blog.mjs",
     "cv": "node scripts/build-cv.mjs",
     "resume": "node scripts/build-resume.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.12",
     "lucide-react": "^0.539.0",
+    "marked": "^16.4.2",
     "next": "^15.4.6",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"

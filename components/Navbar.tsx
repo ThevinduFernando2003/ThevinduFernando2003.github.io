@@ -13,7 +13,7 @@ const links = [
   { href: "#teams", label: "Teams" },
   { href: "#publications", label: "Research" },
   { href: "#open-source", label: "Open Source" },
-  { href: "#writing", label: "Writing" },
+  { href: "/blog/", label: "Blog" },
   { href: "#achievements", label: "Achievements" },
   { href: "#contact", label: "Contact" },
 ];

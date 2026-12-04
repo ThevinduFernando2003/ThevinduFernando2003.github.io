@@ -119,6 +119,11 @@ body {
 .medium-prose img { margin-inline: auto; border: 1px solid var(--color-border); }
 .medium-prose figcaption { font-size: 0.85rem; text-align: center; color: var(--color-text-dim); margin-top: 0.5em; }
 .medium-prose hr { border-color: var(--color-border); }
+.blog-prose h2 { font-size: 1.6rem; }
+.blog-prose table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 0.95rem; }
+.blog-prose th, .blog-prose td { border: 1px solid var(--color-border); padding: 0.5em 0.8em; text-align: left; }
+.blog-prose th { color: var(--color-text); }
+.blog-prose pre { line-height: 1.55; }
 
 /* Light-surface demos (components/demo): swap the dark-theme hairlines and cards. */
 .demo-light .border-white\/10,

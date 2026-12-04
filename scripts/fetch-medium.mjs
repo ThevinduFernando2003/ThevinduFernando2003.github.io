@@ -1,7 +1,7 @@
 // Pulls the Medium RSS feed into data/medium.json at build time.
 // The story HTML is reduced to an allow-list of tags and attributes so it can be
 // rendered on the site safely. If the feed can't be reached, the existing file is kept.
-import { writeFileSync, existsSync } from "node:fs";
+import { writeFileSync, existsSync, readdirSync, readFileSync } from "node:fs";
 
 const FEED = "https://medium.com/feed/@thevindufernando0315";
 const OUT = new URL("../data/medium.json", import.meta.url);
@@ -51,12 +51,21 @@ const pick = (item, tag) => {
   return m ? decode(m[1]).trim() : "";
 };
 
+// Titles published on this site's own blog, so their Medium copies are not listed twice.
+const BLOG = new URL("../content/blog/", import.meta.url);
+const key = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+const own = new Set(
+  (existsSync(BLOG) ? readdirSync(BLOG) : [])
+    .filter((f) => f.endsWith(".md"))
+    .map((f) => key(readFileSync(new URL(f, BLOG), "utf8").match(/^title:(.*)$/m)?.[1] ?? "")),
+);
+
 try {
   const res = await fetch(FEED, { headers: { "User-Agent": "portfolio-build" } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const xml = await res.text();
   const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]);
-  const posts = items.map((item) => {
+  const all = items.map((item) => {
     const raw = pick(item, "content:encoded");
     const content = sanitize(raw);
     const title = pick(item, "title");
@@ -75,7 +84,8 @@ try {
       content,
     };
   });
-  if (!posts.length) throw new Error("feed had no items");
+  if (!all.length) throw new Error("feed had no items");
+  const posts = all.filter((p) => !own.has(key(p.title)));
   writeFileSync(OUT, JSON.stringify(posts, null, 2) + "\n");
   console.log(`medium: saved ${posts.length} stories`);
 } catch (e) {

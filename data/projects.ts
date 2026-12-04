@@ -27,8 +27,8 @@ export const featuredProjects: Project[] = [
     title: "LearnMate AI",
     tagline: "AI study platform for Sri Lankan legal education",
     description:
-      "Turns dense Sri Lankan legal PDFs, Word, PowerPoint and LaTeX files into grounded Q&A, summaries, flashcards and MCQs. Qwen 2.5 is fine-tuned with LoRA/PEFT on a legal corpus, a Qdrant RAG layer grounds every answer, and a Gemini fallback keeps the system answering when the fine-tuned model underperforms.",
-    role: "Owned the ML / fine-tuning track: dataset pipeline, LoRA setup, evaluation and the offline MLOps lifecycle. Merged PRs on ingestion and the hosted fast path.",
+      "Turns dense Sri Lankan legal PDFs, Word, PowerPoint and LaTeX files into grounded Q&A, summaries, flashcards and MCQs. Hybrid retrieval over Qdrant grounds every answer in the student's own pages, and a second model grades each reply. I fine-tuned Qwen 2.5 with LoRA on a Sri Lankan legal corpus; the adapter failed its promotion gate, so the app runs the stock model.",
+    role: "Owned the ML track: built the legal dataset pipeline, trained and evaluated a Qwen 2.5 LoRA adapter (not promoted after failing the accuracy gate) and wrote the MLOps lifecycle. Merged PRs on ingestion, retrieval and the hosted fast path.",
     tags: ["Python", "FastAPI", "React", "Qwen 2.5", "LoRA/PEFT", "Qdrant", "LangChain"],
     github: "https://github.com/LearnMateAI/project",
     context: "Semester 5 team project · ongoing",
@@ -50,7 +50,7 @@ export const featuredProjects: Project[] = [
     tagline: "Multi-agent healthcare navigator — AgenTrix 2026",
     description:
       "Built in 12 hours with Team Dream4: symptom triage with emergency screening, doctor booking, medicine price comparison and OCR-based prescription review — with no diagnosis. CrewAI and Pydantic AI agents, RAG specialty grounding over ChromaDB, multilingual Streamlit UI.",
-    role: "Implemented chat orchestration, emergency screening, RAG specialty grounding and the Streamlit UI shell.",
+    role: "Owned booking: the Pydantic AI booking agent and panel, booking schemas, the reminder-vs-booking intent fix and UI fixes. Later added cancellation, rescheduling and staff access.",
     tags: ["Python", "Streamlit", "CrewAI", "Pydantic AI", "ChromaDB"],
     github: "https://github.com/ThevinduFernando2003/MedBridge-Dream4",
     context: "AgenTrix 2026 hackathon",
@@ -304,7 +304,7 @@ export const contributions: Contribution[] = [
     prs: [
       { title: "Northern Mariana Islands: add 2022 Runoff Election Day", url: "https://github.com/vacanza/holidays/pull/4321", state: "merged" },
       { title: "Bangladesh: add National Revolution and Solidarity Day, confirm 2027 dates", url: "https://github.com/vacanza/holidays/pull/4310", state: "merged" },
-      { title: "Sri Lanka: add 2027 holidays", url: "https://github.com/vacanza/holidays/pull/4286", state: "open" },
+      { title: "Sri Lanka: add 2027 holidays", url: "https://github.com/vacanza/holidays/pull/4286", state: "merged" },
     ],
   },
   {
