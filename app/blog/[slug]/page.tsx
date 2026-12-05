@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { getPosts } from "@/lib/blog";
+import VisitCounter from "@/components/VisitCounter";
 import { PERSON, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -101,7 +102,7 @@ export default async function BlogPost({ params }: Props) {
         {/* Posts are Markdown files in this repository, so the HTML comes from a trusted source. */}
         <div className="medium-prose blog-prose" dangerouslySetInnerHTML={{ __html: p.html }} />
       </article>
-      <footer className="mt-12 border-t border-border pt-6 text-sm text-text-dim">{p.tags.join(" · ")}</footer>
+      <footer className="mt-12 border-t border-border pt-6 text-sm text-text-dim">{p.tags.join(" · ")}<VisitCounter className="mt-4" /></footer>
     </main>
   );
 }

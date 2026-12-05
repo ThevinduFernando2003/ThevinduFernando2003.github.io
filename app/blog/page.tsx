@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import stories from "@/data/medium.json";
 import { formatDate, getPosts } from "@/lib/blog";
+import VisitCounter from "@/components/VisitCounter";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -69,6 +70,7 @@ export default function BlogIndex() {
           </ul>
         </section>
       )}
+      <VisitCounter className="mt-16 justify-center" />
     </main>
   );
 }
