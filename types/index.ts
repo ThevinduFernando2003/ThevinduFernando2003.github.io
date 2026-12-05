@@ -26,4 +26,6 @@ export type GalleryItem = {
   url: string;
   caption: string;
   category: string;
+  /** Photos that share an album are shown as one tile that opens them all. */
+  album?: string;
 };

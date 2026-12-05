@@ -1,1 +1,304 @@
-{}
+{
+  "learnmate-ai": [
+    {
+      "src": "/images/projects/learnmate-ai.jpg",
+      "caption": "Document library and study stats"
+    },
+    {
+      "src": "/images/projects/learnmate-ai-chat.jpg",
+      "caption": "Grounded chat over an uploaded document"
+    }
+  ],
+  "ceylonguide-ai": [
+    {
+      "src": "/images/projects/ceylonguide-ai.jpg",
+      "caption": "Home: multilingual, crowd-aware trip planning"
+    }
+  ],
+  "medbridge-ai": [
+    {
+      "src": "/images/projects/medbridge-ai.jpg",
+      "caption": "Chat with language and location settings"
+    },
+    {
+      "src": "/images/projects/medbridge-ai/architecture-1.jpg",
+      "caption": "System architecture"
+    },
+    {
+      "src": "/images/projects/medbridge-ai/architecture-2.jpg",
+      "caption": "Message routing: emergency screen, intent, then agent"
+    }
+  ],
+  "agrisensenet": [
+    {
+      "src": "/images/projects/agrisensenet.jpg",
+      "caption": "Farm dashboard: weather, sensors and irrigation control"
+    }
+  ],
+  "clinicpro": [
+    {
+      "src": "/images/projects/clinicpro/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/clinicpro/login.jpg",
+      "caption": "Live site: staff login"
+    },
+    {
+      "src": "/images/projects/clinicpro/readme.jpg",
+      "caption": "Features and role-based portals"
+    }
+  ],
+  "one-in-a-million": [
+    {
+      "src": "/images/projects/one-in-a-million/dark.jpg",
+      "caption": "Your number, dark theme"
+    },
+    {
+      "src": "/images/projects/one-in-a-million/light.jpg",
+      "caption": "Light theme"
+    },
+    {
+      "src": "/images/projects/one-in-a-million/fireworks.jpg",
+      "caption": "Fireworks at number 10,000"
+    },
+    {
+      "src": "/images/projects/one-in-a-million/legendary.jpg",
+      "caption": "Legendary: number 100,000"
+    },
+    {
+      "src": "/images/projects/one-in-a-million/million.jpg",
+      "caption": "The last number: 1,000,000"
+    },
+    {
+      "src": "/images/projects/one-in-a-million/mobile.jpg",
+      "caption": "On mobile"
+    }
+  ],
+  "swim-scoring": [
+    {
+      "src": "/images/projects/swim-scoring.jpg",
+      "caption": "Meets list"
+    },
+    {
+      "src": "/images/projects/swim-scoring/login.jpg",
+      "caption": "Officials sign in to upload result sheets"
+    }
+  ],
+  "games-hub": [
+    {
+      "src": "/images/projects/games-hub/home.jpg",
+      "caption": "All 50 games"
+    },
+    {
+      "src": "/images/projects/games-hub/bagh-chal.jpg",
+      "caption": "Bagh Chal against the AI"
+    },
+    {
+      "src": "/images/projects/games-hub/stock-market.jpg",
+      "caption": "Mystery Stock Market"
+    },
+    {
+      "src": "/images/projects/games-hub/nine-mens-morris.jpg",
+      "caption": "Nine Men's Morris board"
+    },
+    {
+      "src": "/images/projects/games-hub/king-of-diamonds.jpg",
+      "caption": "King of Diamonds: five levels, solo or multiplayer"
+    }
+  ],
+  "sports-tracker": [
+    {
+      "src": "/images/projects/sports-tracker.jpg",
+      "caption": "Live scores dashboard"
+    }
+  ],
+  "medihealthmanager": [
+    {
+      "src": "/images/projects/medihealthmanager.jpg",
+      "caption": "Sign-in with role-based demo accounts"
+    }
+  ],
+  "netflix-ml-suite": [
+    {
+      "src": "/images/projects/netflix-ml-suite/overview.jpg",
+      "caption": "Catalogue overview"
+    },
+    {
+      "src": "/images/projects/netflix-ml-suite/titles-added-by-year.jpg",
+      "caption": "Titles added by year"
+    },
+    {
+      "src": "/images/projects/netflix-ml-suite/insights.jpg",
+      "caption": "Insights"
+    },
+    {
+      "src": "/images/projects/netflix-ml-suite/analyzer-form.jpg",
+      "caption": "Title analyzer"
+    },
+    {
+      "src": "/images/projects/netflix-ml-suite/analyzer-result.jpg",
+      "caption": "Analyzer result"
+    },
+    {
+      "src": "/images/projects/netflix-ml-suite/models.jpg",
+      "caption": "Model comparison"
+    }
+  ],
+  "side-game": [
+    {
+      "src": "/images/projects/side-game.jpg",
+      "caption": "Pick a game"
+    }
+  ],
+  "custom-chrome-tab": [
+    {
+      "src": "/images/projects/custom-chrome-tab.jpg",
+      "caption": "New tab: clock, greeting and focus timer"
+    }
+  ],
+  "park-ceylon-driver": [
+    {
+      "src": "/images/projects/park-ceylon.jpg",
+      "caption": "Driver app: live parking map"
+    }
+  ],
+  "park-ceylon-operator": [
+    {
+      "src": "/images/projects/park-ceylon-operator.jpg",
+      "caption": "Operator console sign-in"
+    }
+  ],
+  "hemas-scrg": [
+    {
+      "src": "/images/projects/hemas-scrg.jpg",
+      "caption": "Supply-chain risk graph dashboard"
+    }
+  ],
+  "roleforge-ai": [
+    {
+      "src": "/images/projects/roleforge-ai/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/roleforge-ai/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/roleforge-ai/readme.jpg",
+      "caption": "README: what it does and how to run it"
+    }
+  ],
+  "ask-my-docs": [
+    {
+      "src": "/images/projects/ask-my-docs/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/ask-my-docs/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/ask-my-docs/readme.jpg",
+      "caption": "README: architecture and pipelines"
+    }
+  ],
+  "bookmyhotel": [
+    {
+      "src": "/images/projects/bookmyhotel/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/bookmyhotel/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/bookmyhotel/readme.jpg",
+      "caption": "README: stack"
+    }
+  ],
+  "foodorder": [
+    {
+      "src": "/images/projects/foodorder/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/foodorder/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/foodorder/readme.jpg",
+      "caption": "README: what it does and how to run it"
+    }
+  ],
+  "fitness-coach": [
+    {
+      "src": "/images/projects/fitness-coach/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/fitness-coach/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/fitness-coach/readme.jpg",
+      "caption": "README: what it does and how to run it"
+    }
+  ],
+  "devops": [
+    {
+      "src": "/images/projects/devops/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/devops/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/devops/readme.jpg",
+      "caption": "README: the ten projects"
+    }
+  ],
+  "pintos": [
+    {
+      "src": "/images/projects/pintos/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/pintos/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/pintos/readme.jpg",
+      "caption": "README: what it does and how to run it"
+    }
+  ],
+  "code-problems": [
+    {
+      "src": "/images/projects/code-problems/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/code-problems/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/code-problems/readme.jpg",
+      "caption": "README: what it does and how to run it"
+    }
+  ],
+  "kaggle-track": [
+    {
+      "src": "/images/projects/kaggle-track/cover.jpg",
+      "caption": "Project cover"
+    },
+    {
+      "src": "/images/projects/kaggle-track/repo.jpg",
+      "caption": "GitHub repository"
+    },
+    {
+      "src": "/images/projects/kaggle-track/readme.jpg",
+      "caption": "README: what it does and how to run it"
+    }
+  ]
+}

@@ -422,11 +422,6 @@
       },
       {
         "type": "image",
-        "url": "/images/gallery/interhouse-champions-3.jpg",
-        "caption": "Champion house celebration"
-      },
-      {
-        "type": "image",
         "url": "/images/gallery/interhouse-award-giving.jpg",
         "caption": "Receiving the championship award"
       }
@@ -495,11 +490,6 @@
         "type": "image",
         "url": "/images/gallery/colours-poolside-1.jpg",
         "caption": "Colours award — poolside, Ananda College"
-      },
-      {
-        "type": "image",
-        "url": "/images/gallery/colours-poolside-2.jpg",
-        "caption": "Colours award — Ananda College"
       },
       {
         "type": "image",
@@ -730,11 +720,6 @@
         "type": "image",
         "url": "/images/gallery/two-mile-sea-swim-3.jpg",
         "caption": "Two Miles Sea Swim — finish"
-      },
-      {
-        "type": "image",
-        "url": "/images/gallery/two-mile-sea-swim-4.jpg",
-        "caption": "Two Miles Sea Swim"
       }
     ]
   },
