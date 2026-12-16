@@ -83,6 +83,17 @@ export const featuredProjects: Project[] = [
 /** Deployed web apps with public URLs. */
 export const liveProjects: Project[] = [
   {
+    slug: "visualcs",
+    title: "VisualCS",
+    tagline: "Interactive visual textbook for computer science — open to contributors",
+    description:
+      "A free, open-source library of 120+ topics across computer science, data science, mathematics and engineering. Every topic has an animated simulation of the real mechanism, worked examples computed in code, exam-style questions with model answers and a quiz. Zero dependencies, works offline. Contributions are welcome: fork the repo, add or improve a topic and open a pull request.",
+    tags: ["JavaScript", "HTML/CSS", "Canvas", "Education", "Open source"],
+    live: "https://thevindufernando2003.github.io/visualcs/",
+    github: "https://github.com/ThevinduFernando2003/visualcs",
+    context: "Open source · PRs welcome",
+  },
+  {
     slug: "one-in-a-million",
     title: "One in a Million",
     tagline: "Take a number — until all 1,000,000 are gone",

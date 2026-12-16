@@ -300,5 +300,27 @@
       "src": "/images/projects/kaggle-track/readme.jpg",
       "caption": "README: what it does and how to run it"
     }
+  ],
+  "visualcs": [
+    {
+      "src": "/images/projects/visualcs/index.png",
+      "caption": "Library of topics by subject"
+    },
+    {
+      "src": "/images/projects/visualcs/kafka-sim.png",
+      "caption": "Kafka simulation: partitions, replicas and consumer groups"
+    },
+    {
+      "src": "/images/projects/visualcs/kmeans-sim.png",
+      "caption": "K-Means clustering step by step"
+    },
+    {
+      "src": "/images/projects/visualcs/transformers-sim.png",
+      "caption": "Transformer attention visualised"
+    },
+    {
+      "src": "/images/projects/visualcs/sql-joins-sim.png",
+      "caption": "SQL joins animated"
+    }
   ]
 }
