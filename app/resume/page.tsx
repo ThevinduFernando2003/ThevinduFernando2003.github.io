@@ -213,7 +213,7 @@ export default function ResumePage() {
 
         <h2>Writing</h2>
         <p>
-          Articles on algorithms, AI, market research and swimming on <a href={social("medium")}>Medium</a>.
+          Articles on algorithms, AI, market research, swimming and running on <a href={social("medium")}>Medium</a>.
         </p>
       </article>
     </main>
