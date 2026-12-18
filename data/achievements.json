@@ -1808,6 +1808,21 @@
         "type": "image",
         "url": "/images/gallery/uom-colours-2025.jpg",
         "caption": "University Colours Insignia for Swimming — University of Moratuwa, 2025"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/uom-colours-awards-24-swimmers.jpg",
+        "caption": "Colours Awards 2024 — University of Moratuwa"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/uom-colours-awards-24-seated.jpg",
+        "caption": "At the Colours Awards 2024 ceremony — University of Moratuwa"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/uom-colours-awards-24-group.jpg",
+        "caption": "With fellow colours recipients — Colours Awards 2024"
       }
     ]
   },
@@ -1854,7 +1869,43 @@
     "year": "2026",
     "organization": "IESL RoboGames",
     "description": "Compere & Promoter, Media Committee — hosted the event and contributed to publicity and media promotion for the robotics competition. May 2026.",
-    "media": []
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-compering.jpg",
+        "caption": "Compering IESL RoboGames 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-compering-2.jpg",
+        "caption": "On the mic with the co-compere — IESL RoboGames 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-team.jpg",
+        "caption": "With the organising team — IESL RoboGames 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-portrait.jpg",
+        "caption": "IESL RoboGames 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-portrait-2.jpg",
+        "caption": "IESL RoboGames 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-backstage.jpg",
+        "caption": "Backstage with a competitor — IESL RoboGames 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/robogames-2026-control-desk.jpg",
+        "caption": "At the control desk — IESL RoboGames 2026"
+      }
+    ]
   },
   {
     "id": "168",
@@ -1886,7 +1937,138 @@
     "category": "Leadership",
     "year": "2026",
     "organization": "IEEE Computational Intelligence Society",
-    "description": "IEEE CIS project introducing AI and machine learning to school students.",
-    "media": []
+    "description": "IEEE CIS project introducing AI and machine learning to school students, including the MindModels Educators Event at the National Library, Colombo.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-stage.jpg",
+        "caption": "Speaking at the MindModels Educators Event — National Library, Colombo"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-podium.jpg",
+        "caption": "At the podium — IEEE CIS MindModels"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-demo.jpg",
+        "caption": "Running a hands-on session — IEEE CIS MindModels"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-team.jpg",
+        "caption": "MindModels organising team — IEEE CIS Sri Lanka Section"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-audience.jpg",
+        "caption": "With the team at a MindModels session"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-seated.jpg",
+        "caption": "MindModels Educators Event — National Library, Colombo"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-handover.jpg",
+        "caption": "MindModels Educators Event — National Library, Colombo"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/mindmodels-panel.jpg",
+        "caption": "Panel discussion — MindModels Educators Event"
+      }
+    ]
+  },
+  {
+    "id": "171",
+    "title": "Finisher — ICA International Half-Marathon 2026, 5 km Family Run",
+    "category": "Swimming",
+    "year": "2026",
+    "organization": "Indian Cultural Association, Colombo",
+    "description": "Completed the 5 km Family Run at the ICA International Half-Marathon on 13 December 2026 in Colombo, finishing in 35:56.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-certificate.jpg",
+        "caption": "Certificate of completion — 5 km in 00:35:56"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-medal.jpg",
+        "caption": "With the finisher medal, Galle Face Green"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-finisher.jpg",
+        "caption": "5K Finisher — ICA International Half-Marathon 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-running.jpg",
+        "caption": "On the course — ICA International Half-Marathon 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-running-2.jpg",
+        "caption": "On the course near Galle Face — ICA International Half-Marathon 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-closeup.jpg",
+        "caption": "Bib 3403 and medal"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/ica-5k-2026-friends.jpg",
+        "caption": "With fellow runners after the race"
+      }
+    ]
+  },
+  {
+    "id": "172",
+    "title": "Contestant — ICPC Sri Lanka 2026/27",
+    "category": "Academics",
+    "year": "2026",
+    "organization": "ICPC Sri Lanka",
+    "description": "Competed in the ICPC Sri Lanka 2026/27 programming contest as part of a three-member team.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/icpc-sl-2026-team.jpg",
+        "caption": "With my team at ICPC Sri Lanka 2026/27"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/icpc-sl-2026-team-2.jpg",
+        "caption": "ICPC Sri Lanka 2026/27"
+      }
+    ]
+  },
+  {
+    "id": "173",
+    "title": "Chief Guest — High Techniques Aquatic Club Age Group Swimming Championship 2026",
+    "category": "Swimming",
+    "year": "2026",
+    "organization": "High Techniques Aquatic Club, Ambalangoda",
+    "description": "Invited as chief guest at the 7th Annual Inter Club Boys & Girls Age Group Swimming Championship, held on 29 March 2026.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/gallery/htac-2026-chief-guest.jpg",
+        "caption": "Chief guest — High Techniques Aquatic Club Age Group Swimming Championship 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/htac-2026-welcome.jpg",
+        "caption": "Welcomed as chief guest — Ambalangoda, 29 March 2026"
+      },
+      {
+        "type": "image",
+        "url": "/images/gallery/htac-2026-head-coach.jpg",
+        "caption": "With the High Techniques Aquatic Club head coach — then and now"
+      }
+    ]
   }
 ]
