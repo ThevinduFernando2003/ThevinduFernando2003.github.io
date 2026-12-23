@@ -3,7 +3,6 @@
 import { FormEvent } from "react";
 import { motion } from "framer-motion";
 import { Briefcase, FileDown, GraduationCap, Mail, Send } from "lucide-react";
-import VisitCounter from "@/components/VisitCounter";
 import SocialIcon from "./SocialIcon";
 import { EMAILS, PERSON, SOCIALS } from "@/lib/site";
 
@@ -144,14 +143,6 @@ export default function Contact() {
             <p className="text-[11px] text-text-dim">Opens your email app with the message ready to send.</p>
           </motion.form>
         </div>
-
-        <footer className="mt-20 pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-dim">
-          <p>© {new Date().getFullYear()} Thevindu Fernando · Colombo, Sri Lanka</p>
-          <VisitCounter />
-          <p className="font-[family-name:var(--font-display)] tracking-wide">
-            TF<span className="text-accent">.</span>
-          </p>
-        </footer>
       </div>
     </section>
   );

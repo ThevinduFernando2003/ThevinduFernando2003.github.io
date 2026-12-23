@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, FileDown, FileText, Mail } from "lucide-react";
+import { ArrowRight, FileDown, FileText, Mail } from "lucide-react";
 import SocialIcon from "./SocialIcon";
 import { PERSON, SOCIALS } from "@/lib/site";
 
@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-[92vh] flex items-center justify-center overflow-hidden"
     >
       {/* Animated gradient mesh */}
       <div className="pointer-events-none absolute inset-0" aria-hidden>
@@ -73,11 +73,11 @@ export default function Hero() {
           className="mt-10 flex flex-col sm:flex-row flex-wrap items-center gap-4 justify-center md:justify-start"
         >
           <a
-            href="#projects"
+            href="/projects/"
             className="group inline-flex items-center gap-2 bg-accent text-bg px-7 py-3.5 font-medium hover:scale-[1.03] transition-transform"
           >
             View Projects
-            <ArrowDown size={16} className="group-hover:translate-y-0.5 transition-transform" />
+            <ArrowRight size={16} className="group-hover:translate-x-0.5 transition-transform" />
           </a>
           <a
             href={PERSON.resume}
@@ -96,7 +96,7 @@ export default function Hero() {
             View CV
           </a>
           <a
-            href="#contact"
+            href="/contact/"
             className="inline-flex items-center gap-2 border border-border-hover text-text px-7 py-3.5 hover:border-accent hover:text-accent transition-colors"
           >
             <Mail size={16} />

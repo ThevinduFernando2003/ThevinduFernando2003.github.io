@@ -46,7 +46,7 @@ export default function Organizations() {
                   ))}
                 </ul>
                 {o.seeAlso && (
-                  <a href={`#project-${o.seeAlso.slug}`} className="mt-4 inline-flex items-center gap-1.5 text-sm text-accent hover:underline">
+                  <a href={`/projects/#project-${o.seeAlso.slug}`} className="mt-4 inline-flex items-center gap-1.5 text-sm text-accent hover:underline">
                     Also by this team: {o.seeAlso.title} <ArrowRight size={14} />
                   </a>
                 )}
@@ -84,7 +84,7 @@ export default function Organizations() {
             <li key={o.slug} className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-border py-4 text-sm">
               <span className="font-medium text-text">{o.name}</span>
               <span className="flex flex-wrap gap-5">
-                <a href={`#project-${o.slug}`} className="inline-flex items-center gap-1.5 text-accent hover:underline">
+                <a href={`/projects/#project-${o.slug}`} className="inline-flex items-center gap-1.5 text-accent hover:underline">
                   See project <ArrowRight size={14} />
                 </a>
                 <a href={o.github} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 text-text-muted hover:text-accent">

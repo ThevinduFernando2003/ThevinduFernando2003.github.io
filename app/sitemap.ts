@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: SITE_URL,
+      url: `${SITE_URL}/`,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 1,
@@ -27,6 +27,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ...[...projectImages, ...photos].map((u) => `${SITE_URL}${u}`),
       ],
     },
+    ...["about", "experience", "projects", "research", "open-source", "achievements", "contact"].map((p) => ({
+      url: `${SITE_URL}/${p}/`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: p === "achievements" || p === "projects" ? 0.9 : 0.8,
+    })),
     { url: `${SITE_URL}/demos/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     ...demos.map((d) => ({
       url: `${SITE_URL}/demos/${d.slug}/`,

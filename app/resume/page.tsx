@@ -205,7 +205,7 @@ export default function ResumePage() {
         <h2>Swimming</h2>
         <Points items={r.swimming} />
         <p>
-          Every result is in the <a href={`${SITE_URL}/#achievements`}>full achievements list</a>.
+          Every result is in the <a href={`${SITE_URL}/achievements/`}>full achievements list</a>.
         </p>
 
         <h2>Certificates</h2>

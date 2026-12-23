@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import Link from "next/link";
-import { ArrowLeft, ExternalLink } from "lucide-react";
-import stories from "@/data/medium.json";
-import { formatDate, getPosts } from "@/lib/blog";
-import VisitCounter from "@/components/VisitCounter";
+import { getPosts } from "@/lib/blog";
+import Writing from "@/components/Writing";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -15,11 +15,10 @@ export const metadata: Metadata = {
 export default function BlogIndex() {
   const posts = getPosts();
   return (
-    <main className="mx-auto max-w-4xl px-6 py-10">
-      <Link href="/" className="inline-flex items-center gap-1.5 text-sm text-text-muted hover:text-accent">
-        <ArrowLeft size={15} /> Back to portfolio
-      </Link>
-      <header className="mt-8 mb-12">
+    <>
+      <Navbar />
+    <main className="mx-auto max-w-4xl px-6 pt-28 pb-6">
+      <header className="mb-12">
         <p className="text-sm uppercase tracking-[0.25em] text-accent">Writing</p>
         <h1 className="mt-3 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">Blog</h1>
         <p className="mt-4 max-w-2xl text-text-muted">
@@ -49,28 +48,9 @@ export default function BlogIndex() {
           ))}
         </ul>
       )}
-
-      {stories.length > 0 && (
-        <section>
-          <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold">Earlier stories on Medium</h2>
-          <ul className="mt-6 divide-y divide-border border-y border-border">
-            {stories.map((s) => (
-              <li key={s.id}>
-                <a href={s.link} target="_blank" rel="noopener" className="group flex items-start justify-between gap-4 py-4">
-                  <span>
-                    <span className="block text-text group-hover:text-accent">{s.title}</span>
-                    <span className="text-xs text-text-dim">
-                      {formatDate(s.date)} · {s.minutes} min read
-                    </span>
-                  </span>
-                  <ExternalLink size={15} className="mt-1 shrink-0 text-text-dim" aria-hidden />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      <VisitCounter className="mt-16 justify-center" />
     </main>
+      <Writing />
+      <Footer />
+    </>
   );
 }

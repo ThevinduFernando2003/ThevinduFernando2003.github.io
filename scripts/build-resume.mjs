@@ -21,7 +21,7 @@ const server = createServer((req, res) => {
 });
 await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
 
-const browser = await chromium.launch().catch(() => chromium.launch({ channel: "msedge" }));
+const browser = await chromium.launch().catch(() => chromium.launch({ channel: "chrome" })).catch(() => chromium.launch({ channel: "msedge" }));
 try {
   const page = await browser.newPage();
   await page.goto(`http://127.0.0.1:${server.address().port}/resume/`, { waitUntil: "networkidle" });

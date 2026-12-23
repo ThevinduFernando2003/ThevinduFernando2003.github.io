@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Github, Globe, Youtube } from "lucide-react";
@@ -32,12 +34,14 @@ export default async function DemoPage({ params }: { params: Promise<{ slug: str
   const link = "inline-flex items-center gap-1.5 text-sm text-text-muted hover:text-accent transition-colors";
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+    <>
+      <Navbar />
+    <main className="mx-auto max-w-7xl px-4 pt-24 pb-16 sm:px-6">
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
         <Link href="/demos" className={link}>
           <ArrowLeft size={15} /> All demos
         </Link>
-        <Link href={`/#project-${d.slug}`} className={link}>
+        <Link href={`/projects/#project-${d.slug}`} className={link}>
           Back to portfolio
         </Link>
       </div>
@@ -92,5 +96,7 @@ export default async function DemoPage({ params }: { params: Promise<{ slug: str
         </Link>
       </nav>
     </main>
+      <Footer />
+    </>
   );
 }

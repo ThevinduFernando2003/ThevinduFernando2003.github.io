@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Youtube } from "lucide-react";
 import { demos } from "@/data/demos";
@@ -8,13 +10,15 @@ export const metadata: Metadata = {
   title: "Interactive project demos",
   description:
     "Click-through demos of Thevindu Fernando's projects — AI study tools, travel planners, healthcare agents, IoT dashboards and more. Runs in the browser with sample data.",
-  alternates: { canonical: "/demos" },
+  alternates: { canonical: "/demos/" },
 };
 
 export default function DemosIndex() {
   return (
-    <main className="mx-auto max-w-6xl px-6 py-10">
-      <Link href="/#projects" className="inline-flex items-center gap-1.5 text-sm text-text-muted hover:text-accent">
+    <>
+      <Navbar />
+    <main className="mx-auto max-w-6xl px-6 pt-28 pb-16">
+      <Link href="/projects/" className="inline-flex items-center gap-1.5 text-sm text-text-muted hover:text-accent">
         <ArrowLeft size={15} /> Back to portfolio
       </Link>
       <header className="mt-8 mb-12 max-w-3xl">
@@ -47,5 +51,7 @@ export default function DemosIndex() {
         ))}
       </div>
     </main>
+      <Footer />
+    </>
   );
 }
