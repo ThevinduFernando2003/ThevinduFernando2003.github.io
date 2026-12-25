@@ -125,6 +125,50 @@ export const liveProjects: Project[] = [
   },
 ];
 
+/** Small everyday tools, public and open to contributors. */
+export const toolProjects: Project[] = [
+  {
+    slug: "pocket-ledger",
+    title: "Pocket Ledger",
+    tagline: "Private money tracker in your browser",
+    description:
+      "A Chrome extension: type an amount and a reason, and it decides income or expense and picks the category, learning from your corrections. Weekly, monthly and yearly reports show where the money went. Everything stays in the browser, with optional AES-256 passcode lock, and the extension cannot reach the network.",
+    tags: ["JavaScript", "Chrome Extension", "WebCrypto", "Privacy"],
+    github: "https://github.com/ThevinduFernando2003/pocket-ledger",
+    context: "Open source · first contributors merged",
+  },
+  {
+    slug: "tabscope",
+    title: "TabScope",
+    tagline: "Which tab is eating your memory?",
+    description:
+      "A Chrome extension that ranks every open tab by memory and CPU, explains what is heavy in plain words, and puts background tabs to sleep or closes duplicates in one click.",
+    tags: ["JavaScript", "Chrome Extension", "DevTools Protocol"],
+    github: "https://github.com/ThevinduFernando2003/tabscope",
+    context: "Open source · PRs welcome",
+  },
+  {
+    slug: "focus-timer",
+    title: "Focus Timer",
+    tagline: "Pomodoro timer that tells study from distraction",
+    description:
+      "An always-on-top desktop timer and a Chrome extension. A trained classifier sorts each site into educational, research, work, news, social, entertainment, shopping or not suitable, then nudges or blocks off-task sites during a focus block and shows where your time went.",
+    tags: ["Python", "JavaScript", "Chrome Extension", "scikit-learn"],
+    github: "https://github.com/ThevinduFernando2003/Always-on-Top-Timer",
+    context: "Open source · PRs welcome",
+  },
+  {
+    slug: "inbox-to-calendar",
+    title: "Inbox to Calendar",
+    tagline: "Meeting emails become calendar events with reminders",
+    description:
+      "A Google Apps Script that reads meeting emails and invites across two addresses, adds them to Google Calendar, and sets reminders one day and one hour before. Understands relative dates and Spanish emails thanks to contributors.",
+    tags: ["Google Apps Script", "Gmail", "Google Calendar"],
+    github: "https://github.com/ThevinduFernando2003/inbox-to-calendar",
+    context: "Open source · first contributors merged",
+  },
+];
+
 /** Other builds. */
 export const moreProjects: Project[] = [
   {

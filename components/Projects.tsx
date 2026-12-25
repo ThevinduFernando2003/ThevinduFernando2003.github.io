@@ -7,6 +7,7 @@ import {
   featuredProjects,
   liveProjects,
   moreProjects,
+  toolProjects,
   shotsFor,
   type Project,
 } from "@/data/projects";
@@ -138,6 +139,17 @@ export default function Projects() {
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {liveProjects.map((p, i) => (
+              <ProjectCard key={p.slug} p={p} index={i} large />
+            ))}
+          </div>
+        </div>
+
+        <div id="tools" className="mt-24 scroll-mt-24">
+          <Heading kicker="Open to contribute" title="Everyday tools">
+            Small tools I use every day. They are public, and I welcome pull requests and issues from anyone.
+          </Heading>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {toolProjects.map((p, i) => (
               <ProjectCard key={p.slug} p={p} index={i} large />
             ))}
           </div>

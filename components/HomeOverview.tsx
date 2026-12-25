@@ -2,7 +2,7 @@ import Link from "next/link";
 import {
   ArrowRight, Award, BookOpen, Briefcase, Code2, FlaskConical, GitPullRequest, Mail, MonitorPlay, Trophy, User,
 } from "lucide-react";
-import { featuredProjects, liveProjects, moreProjects } from "@/data/projects";
+import { featuredProjects, liveProjects, moreProjects, toolProjects } from "@/data/projects";
 import { getPosts } from "@/lib/blog";
 
 const glance = [
@@ -13,7 +13,7 @@ const glance = [
 ];
 
 export default function HomeOverview() {
-  const projectCount = featuredProjects.length + liveProjects.length + moreProjects.length;
+  const projectCount = featuredProjects.length + liveProjects.length + toolProjects.length + moreProjects.length;
   const postCount = getPosts().filter((p) => !p.draft).length;
 
   const sections = [

@@ -322,5 +322,21 @@
       "src": "/images/projects/visualcs/sql-joins-sim.png",
       "caption": "SQL joins animated"
     }
+  ],
+  "pocket-ledger": [
+    {
+      "src": "/images/projects/pocket-ledger/add.jpg",
+      "caption": "Type an amount and a reason; the category is picked for you"
+    },
+    {
+      "src": "/images/projects/pocket-ledger/reports.jpg",
+      "caption": "Monthly report: income, spending, net gain and savings rate"
+    }
+  ],
+  "tabscope": [
+    {
+      "src": "/images/projects/tabscope/popup.jpg",
+      "caption": "Every tab ranked by memory and CPU, with sleep and close actions"
+    }
   ]
 }
