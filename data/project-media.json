@@ -338,5 +338,29 @@
       "src": "/images/projects/tabscope/popup.jpg",
       "caption": "Every tab ranked by memory and CPU, with sleep and close actions"
     }
+  ],
+  "focus-timer": [
+    {
+      "src": "/images/projects/focus-timer/dashboard.jpg",
+      "caption": "Dashboard: Pomodoro timer and today's time by category"
+    },
+    {
+      "src": "/images/projects/focus-timer/tabs.jpg",
+      "caption": "Open tabs sorted into categories, with the reason for each"
+    },
+    {
+      "src": "/images/projects/focus-timer/blocked.jpg",
+      "caption": "Not-suitable sites are blocked during a focus block"
+    }
+  ],
+  "inbox-to-calendar": [
+    {
+      "src": "/images/projects/inbox-to-calendar/dashboard.jpg",
+      "caption": "Dashboard with events added from email (sample data)"
+    },
+    {
+      "src": "/images/projects/inbox-to-calendar/activity.jpg",
+      "caption": "Recent activity and settings (sample data)"
+    }
   ]
 }
