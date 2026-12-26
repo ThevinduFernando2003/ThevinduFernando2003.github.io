@@ -341,6 +341,10 @@
   ],
   "focus-timer": [
     {
+      "src": "/images/projects/focus-timer/desktop.jpg",
+      "caption": "Desktop app: countdown and Pomodoro with screen monitoring"
+    },
+    {
       "src": "/images/projects/focus-timer/dashboard.jpg",
       "caption": "Dashboard: Pomodoro timer and today's time by category"
     },

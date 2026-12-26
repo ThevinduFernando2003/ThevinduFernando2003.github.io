@@ -367,6 +367,10 @@ export const contributions: Contribution[] = [
     repoUrl: "https://github.com/azukds/tubular",
     about: "ML feature-engineering and pre-processing transformers for polars and pandas.",
     prs: [
+      { title: "Use logging instead of a verbose flag for BaseTransformer debug output", url: "https://github.com/azukds/tubular/pull/844", state: "merged" },
+      { title: "Enable the E501 line-length lint for mapping.py", url: "https://github.com/azukds/tubular/pull/842", state: "merged" },
+      { title: "Replace get_all_classes in conftest with CLASS_REGISTRY", url: "https://github.com/azukds/tubular/pull/850", state: "open" },
+      { title: "Fix the assert ~any(...) warning checks in mapping function tests", url: "https://github.com/azukds/tubular/pull/849", state: "open" },
       { title: "Return a list from get_transform_exprs for single-expression transformers", url: "https://github.com/azukds/tubular/pull/809", state: "merged" },
       { title: "Single-row benchmarks for the numeric file", url: "https://github.com/azukds/tubular/pull/811", state: "merged" },
       { title: "Single-row benchmarks for the comparison file", url: "https://github.com/azukds/tubular/pull/810", state: "merged" },
@@ -384,29 +388,13 @@ export const contributions: Contribution[] = [
     ],
   },
   {
-    repo: "pymc-devs/pymc",
-    repoUrl: "https://github.com/pymc-devs/pymc",
-    about: "Bayesian modelling and probabilistic programming in Python.",
-    prs: [
-      { title: "Keep normal_lcdf gradient finite at infinite x", url: "https://github.com/pymc-devs/pymc/pull/8683", state: "open" },
-    ],
-  },
-  {
-    repo: "geojupyter/jupytergis",
-    repoUrl: "https://github.com/geojupyter/jupytergis",
-    about: "Collaborative GIS editor in Jupyter.",
-    prs: [
-      { title: "Show the layer name first in add-layer dialogs and focus it", url: "https://github.com/geojupyter/jupytergis/pull/2031", state: "open" },
-    ],
-  },
-  {
     repo: "prod-forge/frontend",
     repoUrl: "https://github.com/prod-forge/frontend",
     about: "React web client, Expo mobile client and design system.",
     prs: [
-      { title: "fix(ui-web): hide decorative icons from screen readers", url: "https://github.com/prod-forge/frontend/pull/51", state: "open" },
-      { title: "refactor(core): remove the duplicated selectItems selector", url: "https://github.com/prod-forge/frontend/pull/50", state: "open" },
-      { title: "refactor(ui-web): reuse the Button classes for Home sign-in links", url: "https://github.com/prod-forge/frontend/pull/52", state: "open" },
+      { title: "fix(ui-web): hide decorative icons from screen readers", url: "https://github.com/prod-forge/frontend/pull/51", state: "merged" },
+      { title: "refactor(core): remove the duplicated selectItems selector", url: "https://github.com/prod-forge/frontend/pull/50", state: "merged" },
+      { title: "refactor(ui-web): reuse the Button classes for Home sign-in links", url: "https://github.com/prod-forge/frontend/pull/52", state: "merged" },
     ],
   },
   {
@@ -414,10 +402,12 @@ export const contributions: Contribution[] = [
     repoUrl: "https://github.com/th30d4y/OpenLearnX",
     about: "Decentralised learning platform with adaptive AI quizzes and NFT certificates.",
     prs: [
-      { title: "fix(frontend): keep the exam code when redirecting after joining a coding exam", url: "https://github.com/th30d4y/OpenLearnX/pull/794", state: "open" },
-      { title: "ci: fix Greetings workflow failing on every PR", url: "https://github.com/th30d4y/OpenLearnX/pull/792", state: "open" },
-      { title: "fix(frontend): configurable API base URL across quiz, coding, course and admin pages", url: "https://github.com/th30d4y/OpenLearnX/pull/789", state: "open" },
-      { title: "docs: use the env var names the frontend and backend read", url: "https://github.com/th30d4y/OpenLearnX/pull/793", state: "open" },
+      { title: "fix(frontend): keep the exam code when redirecting after joining a coding exam", url: "https://github.com/th30d4y/OpenLearnX/pull/794", state: "merged" },
+      { title: "ci: fix Greetings workflow failing on every PR", url: "https://github.com/th30d4y/OpenLearnX/pull/792", state: "merged" },
+      { title: "docs: use the env var names the frontend and backend read", url: "https://github.com/th30d4y/OpenLearnX/pull/793", state: "merged" },
+      { title: "fix(frontend): make admin and join-test pages API base URL configurable", url: "https://github.com/th30d4y/OpenLearnX/pull/791", state: "merged" },
+      { title: "fix(frontend): make coding and course pages API base URL configurable", url: "https://github.com/th30d4y/OpenLearnX/pull/790", state: "merged" },
+      { title: "fix(frontend): make quiz pages API base URL configurable", url: "https://github.com/th30d4y/OpenLearnX/pull/789", state: "merged" },
     ],
   },
   {
